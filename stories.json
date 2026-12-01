@@ -10504,5 +10504,333 @@
       }
     ],
     "story_version": 2
+  },
+  {
+    "day": 36,
+    "date": "2026-12-01",
+    "country": "Chad",
+    "flag": "🇹🇩",
+    "kind": "myth",
+    "title": "मरुभूमि का बाँस: चड के रहस्यमय पेड़",
+    "teaser": "सॉहेल की गर्मी में एक ऐसा पेड़ जो प्यासे यात्री को जीवन देता है।",
+    "story": [
+      "कल्पना कीजिए, सॉहेल की कत्ल जमीन पर छोटी सी हरी धुंध उठ रही है। हवा में सूखी मिट्टी और गर्म रेत की गंध है। दूर-दराज़ में एक अकेला पेड़ खड़ा है, जिसकी शाखाएँ ऊपर की ओर फैली हैं।",
+      "यह कोई साधारण पेड़ नहीं लगता। उसकी तने का रंग हल्का नारंगी है और उस पर मोटे, नुकीले काँटे हैं। स्थानीय लोग इसे 'बांस' नहीं, बल्कि 'स्ट्राइप्स' या 'क्याक' कहते हैं। यह चड के उत्तरी भाग में बहुत आम है।",
+      "माना जाता है कि यह पेड़ तब बलवान होता है जब पानी की खोज असंभव हो जाए। यात्री लोग उसकी शाखाओं से बूँदें निकालने की कोशिश करते हैं, जो कीती जा सकती हैं। यह एक लोककथा का हिस्सा है जो पीढ़ियों से सुनाया गया है।",
+      "उलझन यह है कि यह पेड़ अक्सर खाली जगहों पर पाया जाता है, जहाँ कोई अन्य वनस्पति नहीं है। यह एक अकेलापन का प्रतीक माना जाता है। फिर भी, यह अपने काँटों के बावजूद सुरक्षा का वचन देता है।",
+      "एक बार एक चरवाहे ने कहा कि अगर आप उसकी जड़ों के पास ध्यान से सुनें, तो यह ज़मीन के भीतर छुपे जलधाराओं की आवाज़ सनकर मिलती है। यह तथ्य नहीं, बल्कि एक पुरानी पौराणिक कथा है।",
+      "मोड़ तब आया जब एक संशोधक ने देखा कि पक्षी इस पेड़ के पीछे छिपे इलानों पर बैठते हैं। यह पेड़ वास्तव में एक छिपे हुए उद्धार का केन्द्र है। नहीं, वह केवल एक आश्रय नहीं, बल्कि एक संकेत है।",
+      "नतीजा यह निकला कि यह पेड़ जल का नहीं, बल्कि अस्तित्व की शक्तियों के प्रतीक है। यह कहानी बताती है कि रिक्तता के बीच भी जीवन एक सहायक बना रहता है। यह चड के सांस्कृतिक चित्र को गहरा करता है।",
+      "आज भी चड के उत्तरी इलाकों में लोग इस पेड़ को देखकर सलाम करते हैं। यह एक विनम्रता का प्रतीक है, जो प्रकृति की ताकत का सम्मान करता है। यह एक लोककथा है, न कि वैज्ञानिक प्रमाणित तथ्य।",
+      "यह कहानी प्रसिद्ध क्यों है? क्योंकि यह एक प्रतीक है जो आहट को बयान करती है। यह चड के मरुभूमि के क्षेत्रों में फैली हुई एक लोककथा है। यह एक सांस्कृतिक विरासत का हिस्सा है।",
+      "आज यह कहाँ याद की जाती है? उत्तरी चड के गाँवों में, जहाँ लोग इस पेड़ के चारों ओर अगल-बगल बैठते हैं। यह एक श्रृंखलाओं का विषय बनता है, जिसमें कहानियाँ सुनाई जाती हैं। यह एक सांस्कृतिक अनुभव है।",
+      "क्या यह सच है कि इससे पानी मिलता है? नहीं, यह एक लोककथा है। वैज्ञानिक रूप से यह पेड़ जल का स्रोत नहीं है। यह प्रतीकात्मक रूप से एक संकेत के रूप में उपयोग किया जाता है।",
+      "अंत में, यह कहानी हमें सिखाती है कि विन्म्यता में भी उम्मीद बनी रहती है। यह एक ऐतिहासिक और सांस्कृतिक विषय है। यह चड के सांस्कृतिक परिदृश में एक विशेष स्थान रखता है।"
+    ],
+    "why": "यह कहानी चड के उत्तरी मरुभूमि क्षेत्रों में प्रचलित एक लोककथा है। यह प्रकृति और मानवीय आशा के बीच के संबंध को दर्शाती है।",
+    "where": "उत्तरी चड के गाँवों में, जहाँ लोग इस पेड़ के चारों ओर अगल-बगल बैठते हैं।",
+    "truth": "यह एक लोककथा है, न कि वैज्ञानिक प्रमाणित तथ्य। यह प्रतीकात्मक रूप से एक संकेत के रूप में उपयोग किया जाता है।",
+    "info": [
+      [
+        "राजधानी",
+        "न'दामेन"
+      ],
+      [
+        "भाषा",
+        "अरबी, फ्रांसीसी"
+      ],
+      [
+        "मुद्रा",
+        "सिफ्री"
+      ],
+      [
+        "खास बात",
+        "चड अफ़्रीका का सबसे बड़ा देश है, जो साहारा मरुस्थल के दक्षिणी हिस्से में स्थित है।"
+      ]
+    ],
+    "image_queries": [
+      "Dichrostachys cinerea tree in Sahel Chad",
+      "Acacia tree in Sahara desert Chad"
+    ],
+    "source_queries": [
+      "Chad mythology and folklore",
+      "Vegetable ivory tree Chad",
+      "Sahel flora and fauna Chad"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D8%A7%D9%84%D9%83%D8%A7%D9%84_%D8%B9%D9%8A%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1.jpg/960px-%D8%A7%D9%84%D9%83%D8%A7%D9%84_%D8%B9%D9%8A%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%83%D8%A7%D9%84_%D8%B9%D9%8A%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1.jpg",
+        "en": "الكال عير النيجر",
+        "hi": "🇹🇩 Chad: الكال عير النيجر",
+        "credit": "Mehdibelhaj, CC BY-SA 4.0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_surgeons_work_alongside_the_Chadian_Armed_Forces_during_medical_readiness_exercise_%288473529%29.jpg/960px-US_surgeons_work_alongside_the_Chadian_Armed_Forces_during_medical_readiness_exercise_%288473529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:US_surgeons_work_alongside_the_Chadian_Armed_Forces_during_medical_readiness_exercise_(8473529).jpg",
+        "en": "US surgeons work alongside the Chadian Armed Forces during medical readiness exercise (8473529)",
+        "hi": "🇹🇩 Chad: US surgeons work alongside the Chadian Armed Forces during medical readiness exercise (8473529)",
+        "credit": "U.S. Army photo by Sgt. Anthony Hopper, Public domain",
+        "commons": true
+      }
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          1
+        ],
+        "h": {
+          "hi": "मरुधरक का नज़ारा",
+          "en": "Desert Heat View"
+        },
+        "q": "Chad desert landscape",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Desert_Renewable_Energy_Conservation_Plan_%2829169117743%29.jpg/960px-Desert_Renewable_Energy_Conservation_Plan_%2829169117743%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Desert_Renewable_Energy_Conservation_Plan_(29169117743).jpg",
+          "en": "Desert Renewable Energy Conservation Plan (29169117743)",
+          "hi": "🇹🇩 Chad: Desert Renewable Energy Conservation Plan (29169117743)",
+          "credit": "blmcalifornia, Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "अनोखा पेड़",
+          "en": "Unique Tree"
+        },
+        "q": "Acacia tree thorns",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Thorn_Tree_Sossusvlei_Namib_Desert_Namibia_Luca_Galuzzi_2004.JPG/960px-Thorn_Tree_Sossusvlei_Namib_Desert_Namibia_Luca_Galuzzi_2004.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Thorn_Tree_Sossusvlei_Namib_Desert_Namibia_Luca_Galuzzi_2004.JPG",
+          "en": "Camel Thorn Tree (Acacia erioloba) in Sossusvlei region, Namib-Naukluft National Park, Namib Desert, Namibia, Africa.",
+          "hi": "🇹🇩 Chad: Thorn Tree Sossusvlei Namib Desert Namibia Luca Galuzzi 2004",
+          "credit": "Luca Galuzzi (Lucag), CC BY-SA 2.5",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "जल की उम्मीद",
+          "en": "Hope of Water"
+        },
+        "q": "Traveler finding water desert"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "वस्तुतः तल",
+          "en": "Barren Ground"
+        },
+        "q": "Sahara desert barren land",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Released_to_Public_Sahara_Desert_%28NASA%29_%282075458752%29.jpg/960px-Released_to_Public_Sahara_Desert_%28NASA%29_%282075458752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Released_to_Public_Sahara_Desert_(NASA)_(2075458752).jpg",
+          "en": "Released to Public Sahara Desert (NASA) (2075458752)",
+          "hi": "🇹🇩 Chad: Released to Public Sahara Desert (NASA) (2075458752)",
+          "credit": "pingnews.com, Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "जड़ों की आवाज़",
+          "en": "Sound of Roots"
+        },
+        "q": "Tree roots underground",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Roots_running_underground.jpeg/960px-Roots_running_underground.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Roots_running_underground.jpeg",
+          "en": "Taken at Algonquin Park, Canada. A spread of roots are running under the historic lookout",
+          "hi": "🇹🇩 Chad: Roots running underground",
+          "credit": "User:PBASH607, CC BY-SA 3.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "पक्षियों का आश्रय",
+          "en": "Bird Shelter"
+        },
+        "q": "Birds perching on acacia",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Acacia_pied_barbet_%2838727078252%29.jpg/960px-Acacia_pied_barbet_%2838727078252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Acacia_pied_barbet_(38727078252).jpg",
+          "en": "Yellow-fronted tinker barbet (Pogoniulus chrysoconus) perched in an Acacia tree at Roodeplaat Nature Reserve near Pretoria, South Africa",
+          "hi": "🇹🇩 Chad: Acacia pied barbet (38727078252)",
+          "credit": "Derek Keats from Johannesburg, South Africa, CC BY 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "अस्तित्व का प्रतीक",
+          "en": "Symbol of Existence"
+        },
+        "q": "Symbolic desert tree"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "विनम्रता का प्रतीक",
+          "en": "Symbol of Humility"
+        },
+        "q": "Respect for nature",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Please_respect_nature_-_geograph.org.uk_-_4817914.jpg/960px-Please_respect_nature_-_geograph.org.uk_-_4817914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Please_respect_nature_-_geograph.org.uk_-_4817914.jpg",
+          "en": "Please respect nature",
+          "hi": "🇹🇩 Chad: Please respect nature - geograph.org.uk - 4817914",
+          "credit": "Richard Webb, CC BY-SA 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "सांस्कृतिक विरासत",
+          "en": "Cultural Heritage"
+        },
+        "q": "Chadian cultural heritage",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Chad_valley_co._ltd%2C_biancaneve_e_i_sette_nani%2C_pupazzi_in_panno%2C_wellington_%28shropshire%2C_UK%29_1936_circa.jpg/960px-Chad_valley_co._ltd%2C_biancaneve_e_i_sette_nani%2C_pupazzi_in_panno%2C_wellington_%28shropshire%2C_UK%29_1936_circa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Chad_valley_co._ltd,_biancaneve_e_i_sette_nani,_pupazzi_in_panno,_wellington_(shropshire,_UK)_1936_circa.jpg",
+          "en": "Chad valley co. ltd, biancaneve e i sette nani, pupazzi in panno, wellington (shropshire, UK) 1936 circa",
+          "hi": "🇹🇩 Chad: Chad valley co. ltd, biancaneve e i sette nani, pupazzi in panno, wellington (shropshire, UK) 1936 circa",
+          "credit": "Sailko, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "गाँवों में याद",
+          "en": "Remembered in Villages"
+        },
+        "q": "Villagers sitting under tree",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Villagers_under_the_Banyan_Tree_%2830356944301%29.jpg/960px-Villagers_under_the_Banyan_Tree_%2830356944301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Villagers_under_the_Banyan_Tree_(30356944301).jpg",
+          "en": "Villagers sitting under the Banyan tree, India",
+          "hi": "🇹🇩 Chad: Villagers under the Banyan Tree (30356944301)",
+          "credit": "Mike Prince from Bangalore, India, CC BY 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          11,
+          11
+        ],
+        "h": {
+          "hi": "सत्य और कथा",
+          "en": "Truth and Tale"
+        },
+        "q": "Folklore storytelling Africa",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/African_tribal_performance.jpg/960px-African_tribal_performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:African_tribal_performance.jpg",
+          "en": "African tribal performance",
+          "hi": "🇹🇩 Chad: African tribal performance",
+          "credit": "Nabunje Leticia, CC BY-SA 4.0",
+          "commons": true
+        }
+      }
+    ],
+    "tiles_n": 12,
+    "en": {
+      "title": "Bamboo of the Desert: The Mysterious Chadian Tree",
+      "teaser": "In the scorching heat, a tree that offers life to the thirsty traveler.",
+      "story": [
+        "Imagine a thin green haze rising from the cracked, blistering earth. The air is thick with the scent of dry soil and heated sand. In the far distance, a solitary tree stands firm, its branches reaching upward into the sky.",
+        "This is no ordinary tree. Its trunk exhibits a pale orange hue and is armor-plated with thick, sharp thorns. Locals do not call it 'bamboo'; instead, they refer to it as 'strips' or 'kyak'. It is remarkably common in the northern regions of Chad.",
+        "Legend holds that this tree becomes potent when the search for water proves impossible. Travelers attempt to extract droplets from its branches, which are said to be drinkable. This narrative forms part of a folklore tradition passed down through generations.",
+        "The puzzle lies in the fact that this tree is often found in barren spots where no other vegetation survives. It is considered a symbol of loneliness. Yet, despite its thorns, it offers a promise of protection.",
+        "Once, a herdsman claimed that if you listen carefully near its roots, you can hear the sound of hidden underground water streams. This is not a scientific fact, but rather an ancient mythical tale.",
+        "The plot thickened when an observer noticed birds perching on the hidden leaves behind the tree. It is truly a center of covert sanctuary. No, it is not merely a shelter, but a sign.",
+        "The conclusion emerged that this tree is not a symbol of water, but of existential powers. This story illustrates that even in emptiness, life remains an ally. It adds depth to the cultural landscape of Chad.",
+        "Even today, in the northern areas of Chad, people salute this tree upon seeing it. It is a symbol of humility, respecting the power of nature. This is a folk tale, not a scientifically proven fact.",
+        "Why is this story famous? Because it is a symbol that articulates the whisper of the desert. It is a folklore spread across the arid regions of Chad. It is an integral part of cultural heritage.",
+        "Where is it remembered today? In the villages of Northern Chad, where people sit in circles around this tree. It becomes a subject for storytelling gatherings where tales are recited. It is a cultural experience.",
+        "Is it true that water can be obtained from it? No, it is a folk tale. Scientifically, this tree is not a source of water. It is used symbolically as a signpost.",
+        "Finally, this story teaches us that hope persists even in barrenness. It is a historical and cultural topic. It holds a unique place in the cultural landscape of Chad."
+      ],
+      "why": "This story is a folklore prevalent in the northern desert regions of Chad. It depicts the relationship between nature and human hope.",
+      "where": "In the villages of Northern Chad, where people sit in circles around this tree.",
+      "truth": "It is a folk tale, not a scientifically proven fact. It is used symbolically as a signpost.",
+      "info": [
+        [
+          "Capital",
+          "N'Djamena"
+        ],
+        [
+          "Language",
+          "Arabic, French"
+        ],
+        [
+          "Currency",
+          "CFA Franc"
+        ],
+        [
+          "Special Feature",
+          "Chad is the largest country in Africa, located in the southern part of the Sahara Desert."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "List of legendary creatures by type",
+        "url": "https://en.wikipedia.org/wiki/List_of_legendary_creatures_by_type",
+        "publisher": "Wikipedia",
+        "note": "This list of legendary creatures from mythology, folklore and fairy tales is sorted by their classification or affiliation."
+      },
+      {
+        "title": "Shea butter",
+        "url": "https://en.wikipedia.org/wiki/Shea_butter",
+        "publisher": "Wikipedia",
+        "note": "Shea butter ( SHEE,  SHEE-ə, or  SHAY; Bambara: ߛߌ߮ߕߎߟߎ, romanized: sìtulu) is a fat (triglyceride; mainly oleic acid and stearic acid) extracted from the nut o"
+      },
+      {
+        "title": "Sahel",
+        "url": "https://en.wikipedia.org/wiki/Sahel",
+        "publisher": "Wikipedia",
+        "note": "The Sahel region (; from Arabic  ساحل sāḥil [ˈsaːħil], \"coast, shore\"), or Sahelian acacia savanna, is a biogeographical region in Africa.",
+        "hi_url": "https://hi.wikipedia.org/wiki/सहेल"
+      }
+    ],
+    "story_version": 2
   }
 ]
