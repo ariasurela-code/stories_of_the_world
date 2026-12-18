@@ -14243,7 +14243,15 @@
           "hi": "घरों और अस्पतालों में पनाह",
           "en": "Shelter in Plain Sight"
         },
-        "q": "Bispebjerg Hospital Copenhagen"
+        "q": "Bispebjerg Hospital Copenhagen",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bispebjerg_Hospital_-_door_handletree.jpg/960px-Bispebjerg_Hospital_-_door_handletree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Bispebjerg_Hospital_-_door_handletree.jpg",
+          "en": "This was a signature detail of the architect Morten Nyrop. WikiWednesday: Wikipedians tour Bispebjerg Hospital grounds, 6 May 2015",
+          "hi": "🇩🇰 Denmark: Bispebjerg Hospital - door handletree",
+          "credit": "Karen Mardahl, CC BY-SA 2.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -14516,7 +14524,15 @@
           "hi": "अफ्रीका का सबसे निचला छोर",
           "en": "Africa's Lowest Basin"
         },
-        "q": "Lake Assal Djibouti landscape"
+        "q": "Lake Assal Djibouti landscape",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Overlook_to_Lake_Asal_Crater.JPG/960px-Overlook_to_Lake_Asal_Crater.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Overlook_to_Lake_Asal_Crater.JPG",
+          "en": "This picture was taken from a scenic overlook above the Lake Asal (Lac Assal) crater",
+          "hi": "🇩🇯 Djibouti: Overlook to Lake Asal Crater",
+          "credit": "Russell Saari, FAL",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -14790,7 +14806,15 @@
           "hi": "ओरिनोको का महानाग",
           "en": "The Great Serpent of Orinoco"
         },
-        "q": "Orinoco delta water"
+        "q": "Orinoco delta water",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1635_Blaeu_Map_Guiana%2C_Venezuela%2C_and_El_Dorado_-_Geographicus_-_Guiana-blaeu-1635.jpg/960px-1635_Blaeu_Map_Guiana%2C_Venezuela%2C_and_El_Dorado_-_Geographicus_-_Guiana-blaeu-1635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:1635_Blaeu_Map_Guiana,_Venezuela,_and_El_Dorado_-_Geographicus_-_Guiana-blaeu-1635.jpg",
+          "en": "1635 Blaeu Map Guiana, Venezuela, and El Dorado - Geographicus - Guiana-blaeu-1635",
+          "hi": "🇩🇲 Dominica: 1635 Blaeu Map Guiana, Venezuela, and El Dorado - Geographicus - Guiana-blaeu-1635",
+          "credit": "Willem Blaeu, Public domain",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -14886,7 +14910,15 @@
           "hi": "पहचान की ढाल",
           "en": "Shield of Identity"
         },
-        "q": "Kalinago Barana Aute"
+        "q": "Kalinago Barana Aute",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Dominica_IMG_5451.jpg/960px-Dominica_IMG_5451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Dominica_IMG_5451.jpg",
+          "en": "Dominica, Carib territory",
+          "hi": "🇩🇲 Dominica: Dominica IMG 5451",
+          "credit": "Dirk.heldmaier, CC BY-SA 3.0",
+          "commons": true
+        }
       }
     ],
     "tiles_n": 12,
@@ -15062,7 +15094,15 @@
           "hi": "निडर मिनर्वा",
           "en": "Fearless Minerva"
         },
-        "q": "Casa Museo Hermanas Mirabal"
+        "q": "Casa Museo Hermanas Mirabal",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Casa_Museo_Hermanas_Mirabal_bustos.jpg/960px-Casa_Museo_Hermanas_Mirabal_bustos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Museo_Hermanas_Mirabal_bustos.jpg",
+          "en": "Casa Museo Hermanas Mirabal bustos",
+          "hi": "🇩🇴 Dominican Republic: Casa Museo Hermanas Mirabal bustos",
+          "credit": "Ernesto Rodgar, CC BY-SA 4.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -15256,6 +15296,293 @@
         "url": "https://en.wikipedia.org/wiki/June_14th_Revolutionary_Movement",
         "publisher": "Wikipedia",
         "note": "The June 14th Revolutionary Movement (Spanish: Movimiento Revolucionario 14 de Junio), also known as the 14th of June Movement and abbreviated 14J or 1J4, was a"
+      }
+    ],
+    "story_version": 2
+  },
+  {
+    "day": 52,
+    "date": "2026-12-18",
+    "country": "Ecuador",
+    "flag": "🇪🇨",
+    "kind": "myth",
+    "title": "कीटो की वह अधूरी दीवार और एक चालाक कारीगर",
+    "teaser": "कीटो के विशाल गिरजाघर की वो एक अधूरी ईंट, जिसने शैतान के साथ हुए सौदे को पलक झपकते ही पलट दिया।",
+    "story": [
+      "पिचिंचा ज्वालामुखी की ठंडी गोद में बसे कीटो शहर की शामें बड़ी अजीब होती हैं। सूरज ढलते ही बादलों का झुरमुट पथरीली संकरी गलियों में उतर आता है, मानो आकाश ज़मीन से बतियाने चला आया हो। औपनिवेशिक दौर की बात है, जब शहर के सबसे बड़े चौराहे पर संत फ्रांसिस का भव्य गिरजाघर सिर उठा रहा था। इसी चौराहे पर एक दिन कांतुंया नाम का एक स्थानीय कारीगर उदास बैठा था।",
+      "कांतुंया लकड़ी और पत्थरों का उस्ताद था, जिसके हाथों में जादू माना जाता था। फ्रांसिस्कन पादरियों ने उसे गिरजाघर के सामने का विशाल चबूतरा और अहाता बनाने का जिम्मा सौंपा था। काम बड़ा था और वक्त बहुत कम। पादरियों ने साफ़ कह दिया था कि अगर तय तारीख़ की भोर तक यह काम पूरा नहीं हुआ, तो कांतुंया को एक पाई भी नहीं मिलेगी और उसे जेल की हवा खानी पड़ेगी।",
+      "हफ्ते बीतते गए, पर काम उम्मीद से कहीं ज़्यादा भारी निकला। भारी-भरकम ज्वालामुखी चट्टानों को तराशना और उन्हें करीने से जोड़ना कोई बच्चों का खेल नहीं था। आख़िरी रात आ पहुँची और अहाते का एक बड़ा हिस्सा अब भी अधूरा पड़ा था। आसमान में तारे चमकने लगे थे, और कांतुंया का दिल डूबता जा रहा था।",
+      "निराशा के उस सन्नाटे में, जब कीटो की ठंडी हवाएं हड्डियों तक सिहरन दौड़ा रही थीं, एक अजीब सी हलचल हुई। पत्थरों के ढेर के पीछे से धुआँ सा उठा और एक साया उभरकर सामने आया। लोककथा कहती है कि वह कोई और नहीं, बल्कि साक्षात शैतान था। उसने कांतुंया की बेबसी को ताड़ लिया था और चेहरे पर एक धूर्त मुस्कान लिए खड़ा था।",
+      "उस रहस्यमयी साए ने एक प्रस्ताव रखा। उसने कहा कि वह और उसके कारिंदे रात भर में पूरा चबूतरा तैयार कर देंगे, और सूरज उगने से पहले हर पत्थर अपनी जगह जम जाएगा। बदले में उसने कोई सोना-चाँदी नहीं माँगा, बल्कि कांतुंया की आत्मा की माँग की। कांतुंया मौत के डर और बेबसी के फेर में फँस गया, पर उसके दिमाग़ में कोई योजना भी कौंध रही थी।",
+      "उसने काँपते हाथों से शर्त मान ली, लेकिन एक बात साफ़ कह दी। अगर सुबह पहला मुर्ग़ा बाँग दे और एक भी पत्थर लगना बाकी रह जाए, तो सौदा वहीं टूट जाएगा और उसकी आत्मा पूरी तरह आज़ाद रहेगी। शैतान ने हंसकर हामी भरी, क्योंकि उसके लिए यह काम चुटकियों का था। देखते ही देखते ज़मीन से सैकड़ों बौने निकले और पत्थरों को तराशने में जुट गए।",
+      "आधी रात बीतते-बीतते चबूतरा ऐसे सजने लगा जैसे कोई चमत्कार हो रहा हो। छीनी और हथौड़े की खट-खट से पूरी घाटी गूँज रही थी, पर अजीब बात यह थी कि शहर का कोई बाशिंदा इस आवाज़ से जागा नहीं। कांतुंया किनारे खड़ा अपनी किस्मत का फ़ैसला होते देख रहा था। उसे लगा कि उसने अपनी रूह का सौदा करके बहुत बड़ी भूल कर दी है।",
+      "जैसे-जैसे रात का आख़िरी पहर नज़दीक आने लगा, काम क़रीब-क़रीब ख़त्म होने को था। कांतुंया चुपके से उस जगह पहुँचा जहाँ दीवार का आख़िरी हिस्सा जोड़ा जा रहा था। जब सारे कारिंदे पत्थरों को जमाने में मदहोश थे, कांतुंया ने चालाकी से एक तराशा हुआ पत्थर उठाया और उसे अपने चोगे में छुपाकर पास के मलबे में दबा दिया। कुछ लोग कहते हैं कि उसने उस पत्थर पर पवित्र शब्द उकेर दिए थे, जिससे कोई शैतानी हाथ उसे छू न सके।",
+      "आसमान का रंग गहरा नीला होने लगा और पिचिंचा की चोटियों पर भोर की पहली उजली लकीर खिंच गई। ठीक उसी पल कीटो की किसी छत से पहले मुर्ग़े ने ज़ोरदार बाँग दी। शैतान खिलखिलाया और कांतुंया की तरफ़ बढ़ा कि अब तुम्हारी आत्मा मेरी है। लेकिन कांतुंया ने मुस्कुराते हुए दीवार की ओर इशारा किया।",
+      "दीवार के एक कोने में एक पत्थर की जगह साफ़ खाली पड़ी थी। शैतान बौखला गया और उसने अपने कारिंदों को पत्थर ढूँढ़ने का हुक्म दिया, लेकिन वक्त हाथ से फिसल चुका था। सूरज की पहली किरण गिरजाघर के गुंबद पर पड़ चुकी थी। शर्त के मुताबिक़ काम अधूरा रह गया था, और शैतान को अपनी हार माननी पड़ी।",
+      "क्रोध में फुंफकारता हुआ वह साया ज़मीन में समा गया और उसके साथ ही सारी ख़ौफ़नाक आवाज़ें भी ग़ायब हो गईं। सुबह जब पादरी अहाते का मुआयना करने पहुँचे, तो उन्होंने कांतुंया को सही-सलामत पाया और अहाता लगभग मुकम्मल था। कांतुंया को उसका मेहनताना मिला और उसकी जान भी बच गई।",
+      "आज भी कीटो के ऐतिहासिक चौराहे पर सेंट फ्रांसिस का यह चर्च सीना ताने खड़ा है। जब भी कोई गाइड पर्यटकों को उस दीवार के पास ले जाता है, तो वह एक खाली जगह दिखाकर यही कहानी दोहराता है। यह महज़ एक लोककथा नहीं, बल्कि लातिन अमेरिका के उन मूल निवासियों की सूझबूझ का प्रतीक है, जिन्होंने बड़ी से बड़ी ताक़तों के सामने कभी अपनी बुद्धि और पहचान का सौदा नहीं किया।"
+    ],
+    "why": "यह इक्वाडोर की सबसे प्रिय और लोकप्रिय लोककथाओं में से एक है, जो सदियों से पीढ़ी-दर-पीढ़ी सुनाई जाती रही है। यह कहानी स्थानीय लोगों की चालाकी और बुद्धि की जीत को दर्शाती है, जहाँ एक साधारण कारीगर ने अपने दिमाग़ से असंभव को संभव कर दिखाया।",
+    "where": "यह कहानी इक्वाडोर की राजधानी कीटो के ऐतिहासिक केंद्र में स्थित 'प्लाज़ा डी सैन फ्रांसिस्को' (Plaza de San Francisco) और चर्च से जुड़ी है। आज भी कीटो आने वाले सैलानियों को इस गिरजाघर के अहाते में वह जगह दिखाई जाती है जहाँ कथित तौर पर एक पत्थर गायब है।",
+    "truth": "ऐतिहासिक रूप से फ्रांसिस्को कांतुंया एक वास्तविक मूल निवासी (इंडीजीनस) बढ़ई और धातु-शिल्पी थे, जिन्होंने इस चर्च के लिए काम किया था। शैतान के साथ सौदे और गायब पत्थर की बात पूरी तरह से औपनिवेशिक दौर की एक लोककथा और किंवदंती है, जो संभवतः कांतुंया की असाधारण निर्माण गति और हुनर को समझाने के लिए गढ़ी गई थी।",
+    "info": [
+      [
+        "राजधानी",
+        "कीटो (Quito)"
+      ],
+      [
+        "भाषा",
+        "स्पैनिश (आधिकारिक), किचुआ और अन्य मूल भाषाएँ"
+      ],
+      [
+        "मुद्रा",
+        "अमेरिकी डॉलर (USD)"
+      ],
+      [
+        "खास बात",
+        "इक्वाडोर का नाम भूमध्य रेखा (Equator) के नाम पर पड़ा है, जो इस देश के ठीक बीच से होकर गुज़रती है।"
+      ]
+    ],
+    "image_queries": [
+      "Plaza de San Francisco Quito atrium",
+      "Church and Convent of St. Francis Quito exterior"
+    ],
+    "source_queries": [
+      "Cantuña legend Quito",
+      "Church and Convent of San Francisco, Quito",
+      "Folklore of Ecuador"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cuenca_Puente_Roto_seen_from_above.jpg/960px-Cuenca_Puente_Roto_seen_from_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuenca_Puente_Roto_seen_from_above.jpg",
+        "en": "Puente Roto seen from above, Cuenca, Azuay, Ecuador",
+        "hi": "🇪🇨 Ecuador: Cuenca Puente Roto seen from above",
+        "credit": "Ymblanter, CC BY-SA 4.0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Puente_Roto_Cuenca_Ecuador.png/960px-Puente_Roto_Cuenca_Ecuador.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_Roto_Cuenca_Ecuador.png",
+        "en": "Painture exposition because of the independece celebration in Cuenca, Ecuador under the \"Broken Bridge\" (\"Puente Roto\").",
+        "hi": "🇪🇨 Ecuador: Puente Roto Cuenca Ecuador",
+        "credit": "PAULOGARCIA2005, CC BY 3.0",
+        "commons": true
+      }
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          1
+        ],
+        "h": {
+          "hi": "कीटो की शाम और उदास कारीगर",
+          "en": "Dusk over Quito's Plaza"
+        },
+        "q": "Plaza San Francisco Quito Ecuador",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Quito_Plaza_de_San_Francisco_northeastern_side.jpg/960px-Quito_Plaza_de_San_Francisco_northeastern_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Quito_Plaza_de_San_Francisco_northeastern_side.jpg",
+          "en": "The northeastern side of Plaza de San Francisco, Quito, Pichincha, Ecuador",
+          "hi": "🇪🇨 Ecuador: Quito Plaza de San Francisco northeastern side",
+          "credit": "Ymblanter, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "भारी चट्टानें और घटता वक्त",
+          "en": "Stones and the Ticking Clock"
+        },
+        "q": "Church San Francisco Quito stone facade"
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "सन्नाटे में शैतान की दस्तक",
+          "en": "A Shadow in the Fog"
+        },
+        "q": "Quito historic center night fog"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "रूह का ख़ौफ़नाक सौदा",
+          "en": "The Unholy Bargain"
+        },
+        "q": "Iglesia de San Francisco Quito steps",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%28Iglesia_de_San_Francisco_antique_door%29.JPG/960px-%28Iglesia_de_San_Francisco_antique_door%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:(Iglesia_de_San_Francisco_antique_door).JPG",
+          "en": "Iglesia de San Francisco, Quito",
+          "hi": "🇪🇨 Ecuador: (Iglesia de San Francisco antique door)",
+          "credit": "David Adam Kess, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "मुर्ग़े की बाँग की शर्त",
+          "en": "Terms of the Dawn"
+        },
+        "q": "Plaza San Francisco Quito morning"
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "आधी रात का तिलिस्म",
+          "en": "Midnight Construction"
+        },
+        "q": "San Francisco Church Quito stone"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "कारीगर की गुप्त चाल",
+          "en": "The Hidden Stone"
+        },
+        "q": "San Francisco atrium Quito detail"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "भोर की पहली किरण",
+          "en": "First Light on Pichincha"
+        },
+        "q": "Pichincha volcano Quito sunrise",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sunrise_at_Pichincha_in_Quito_Ecuador.JPG/960px-Sunrise_at_Pichincha_in_Quito_Ecuador.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Pichincha_in_Quito_Ecuador.JPG",
+          "en": "Sunrise at Pichincha in Quito Ecuador",
+          "hi": "🇪🇨 Ecuador: Sunrise at Pichincha in Quito Ecuador",
+          "credit": "David Adam Kess, CC BY-SA 3.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "दीवार की खाली जगह",
+          "en": "The Missing Stone"
+        },
+        "q": "Cantuña chapel San Francisco Quito"
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "शैतान की करारी हार",
+          "en": "The Devil's Defeat"
+        },
+        "q": "Iglesia San Francisco Quito exterior",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Iglesia_de_San_Francisco%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_217-219_HDR.JPG/960px-Iglesia_de_San_Francisco%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_217-219_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco,_Quito,_Ecuador,_2015-07-22,_DD_217-219_HDR.JPG",
+          "en": "Iglesia de San Francisco, Quito, Ecuador, 2015-07-22, DD 217-219 HDR",
+          "hi": "🇪🇨 Ecuador: Iglesia de San Francisco, Quito, Ecuador, 2015-07-22, DD 217-219 HDR",
+          "credit": "Diego Delso, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          11,
+          11
+        ],
+        "h": {
+          "hi": "अमर किंवदंती और पहचान",
+          "en": "The Enduring Legend"
+        },
+        "q": "San Francisco Quito square sunny"
+      }
+    ],
+    "tiles_n": 12,
+    "en": {
+      "title": "Quito's Missing Stone and the Cunning Mason",
+      "teaser": "The legend of Quito’s grand cathedral and the single missing stone that outsmarted a bargain with the Devil.",
+      "story": [
+        "Evenings settle strangely over Quito, nestled in the cold shadow of the Pichincha volcano. As dusk falls, a sea of low clouds drifts through the narrow, cobbled alleys, as though the heavens had descended to whisper secrets to the earth. Back in colonial times, when the grand Church of Saint Francis was rising over the city’s central square, an indigenous master builder named Cantuña sat despondent upon the raw stone steps.",
+        "Cantuña was a maestro of stone and timber, a man whispered to possess magic in his hands. The Franciscan friars had entrusted him with the monumental task of constructing the cathedral’s vast atrium and stone terrace. The undertaking was colossal, and the timeframe impossibly brief. The friars had made their terms mercilessly clear: if the courtyard was not complete by the dawn of the agreed date, Cantuña would not receive a single coin—and would spend the rest of his days rotting in a prison cell.",
+        "Weeks slipped by like melting snow, and the task proved far heavier than anticipated. Hewing massive volcanic boulders and dressing them with flawless precision was no easy feat. Now, the final night had arrived, and a gaping expanse of the atrium still lay bare. As cold stars glittered across the Andean sky, Cantuña’s heart sank into despair.",
+        "In the bleak quietude of that freezing Quito night, when the mountain winds bit straight to the bone, a strange tremor rippled through the air. A thick wisp of sulfurous smoke curled from behind a pile of rock, and from the haze stepped a looming shadow. Legend tells that it was the Devil himself. Sensing the artisan's utter helplessness, the dark figure stood before him with a wicked, triumphant grin.",
+        "The mysterious specter made an offer. He promised that he and his demonic legions would raise the entire stone plaza overnight, bedding every block firmly in place before sunrise. In return, he demanded neither gold nor silver—only Cantuña’s eternal soul. Caught between the terror of a cell and the abyss of doom, Cantuña felt trapped, yet a desperate spark of cunning flared in his mind.",
+        "With trembling hands, Cantuña accepted the pact, but attached one unyielding condition: if even a single stone remained unset when the first rooster crowed at dawn, the bargain would be null and void, and his soul would remain untouched. The Devil chuckled, confident in his dark powers, and struck the deal. In an instant, the earth cracked open, and swarms of imps and demons burst forth, swinging picks and laying masonry with terrifying speed.",
+        "By midnight, the courtyard was materializing as if by supernatural sorcery. The rhythmic clinking of chisels and hammers echoed across the valley, yet strangely, not a single townsfolk awoke from their slumber. Standing in the shadows, watching his fate being chiseled into eternity, a cold dread seized Cantuña. He had wagered his eternal soul, and the price of his blunder was creeping closer.",
+        "As the final watch of the night approached, the atrium was practically complete. Moving like a ghost amidst the frenzy, Cantuña slipped toward the wall where the last stones were being set. While the imps were consumed by their frenetic labor, the mason quietly slid a carved paving stone from the heap, concealed it beneath his woolen poncho, and buried it under a pile of rubble. Some whisper he had carved a sacred blessing into the stone, rendering it untouchable to demonic hands.",
+        "The indigo sky began to pale, and the first sharp ribbon of daylight broke over the peaks of Pichincha. At that very breath, a rooster crowed proudly from a nearby rooftop. The Devil sneered with delight, advancing toward Cantuña with outstretched claws, hissing that his soul was now forfeit. But Cantuña simply smiled and pointed to the wall.",
+        "Right in the corner of the masonry, a solitary, undeniable void remained. The Devil flew into a frantic rage, barking orders at his minions to find the missing block, but time had already slipped through his fingers. The golden rays of dawn struck the church's dome. By the terms of their own contract, the work was incomplete, and the Prince of Darkness had lost.",
+        "Hissing with fury and shame, the demon sank into the subterranean fires, and the unholy din evaporated into the crisp morning air. When the Franciscan friars arrived to inspect the courtyard, they found Cantuña safe, the expansive terrace almost miraculously finished. The master builder received his hard-earned wages, his freedom, and his immortal soul intact.",
+        "To this day, the majestic Church and Convent of San Francisco presides over Quito’s historic square. Whenever local guides lead travelers along the stone terrace, they point out the empty gap in the wall and retell the tale of the wily artisan. It is more than just a ghostly legend; it remains an enduring emblem of indigenous wit and defiance—a testament that even the most formidable masters could not bargain away the spirit of a clever man."
+      ],
+      "why": "This is one of Ecuador's most beloved and famous folktales, passed down through generations. It celebrates the cunning and intellect of the local indigenous people, showing how a humble artisan used his quick wit to triumph over an impossible demonic bargain.",
+      "where": "The legend is rooted in the Plaza de San Francisco and the historic Church and Convent of San Francisco, located in the UNESCO-listed historic center of Quito, Ecuador. Even today, visitors are shown the specific niche in the stone atrium where the block is said to be missing.",
+      "truth": "Historically, Francisco Cantuña was a real indigenous master carpenter, builder, and metalsmith who worked on the church complex. The demonic pact and the trick of the missing stone are colonial-era folk legends, likely invented to explain his extraordinary speed, skill, and the grand scale of his architectural achievements.",
+      "info": [
+        [
+          "Capital",
+          "Quito"
+        ],
+        [
+          "Languages",
+          "Spanish (official), Kichwa, and other indigenous languages"
+        ],
+        [
+          "Currency",
+          "United States Dollar (USD)"
+        ],
+        [
+          "Notable Fact",
+          "Ecuador is named after the Equator, which runs directly through the country."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Basilica and Convent of San Francisco, Quito",
+        "url": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_San_Francisco,_Quito",
+        "publisher": "Wikipedia",
+        "note": "The Basilica and Convent of San Francisco (Spanish: Iglesia y Convento de San Francisco), commonly known as el San Francisco, is a Catholic basilica that stands"
+      },
+      {
+        "title": "Olga Fisch",
+        "url": "https://en.wikipedia.org/wiki/Olga_Fisch",
+        "publisher": "Wikipedia",
+        "note": "Olga Anhalzer Fisch (Budapest, 1901- Quito, December 30, 1990) was a Bauhaus artist, rug maker, art collector, and gallery owner."
+      },
+      {
+        "title": "Swan maiden",
+        "url": "https://en.wikipedia.org/wiki/Swan_maiden",
+        "publisher": "Wikipedia",
+        "note": "The \"swan maiden\" (German: Schwanjungfrau) is a tale classified as ATU 400, \"The Swan Maiden\" or \"The Man on a Quest for His Lost Wife\", in which a man makes a "
       }
     ],
     "story_version": 2
