@@ -16525,7 +16525,15 @@
           "hi": "तालिन की ठंडी शाम",
           "en": "Twilight Over Tallinn"
         },
-        "q": "Tallinn Song Festival Grounds"
+        "q": "Tallinn Song Festival Grounds",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tallinn_Song_Festival_Grounds%2C_Tallinn%2C_Estonia%2C_2012-08-12%2C_DD_13.JPG/960px-Tallinn_Song_Festival_Grounds%2C_Tallinn%2C_Estonia%2C_2012-08-12%2C_DD_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Song_Festival_Grounds,_Tallinn,_Estonia,_2012-08-12,_DD_13.JPG",
+          "en": "Tallinn Song Festival Grounds, Tallinn, Estonia",
+          "hi": "🇪🇪 Estonia: Tallinn Song Festival Grounds, Tallinn, Estonia, 2012-08-12, DD 13",
+          "credit": "Diego Delso, CC BY-SA 3.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -16743,6 +16751,267 @@
         "url": "https://en.wikipedia.org/wiki/Baltic_Way",
         "publisher": "Wikipedia",
         "note": "The Baltic Way (Lithuanian: Baltijos kelias; Latvian: Baltijas ceļš; Estonian: Balti kett) or Baltic Chain (also \"Chain of Freedom\") was a peaceful political de"
+      }
+    ],
+    "story_version": 2
+  },
+  {
+    "day": 57,
+    "date": "2026-12-24",
+    "country": "Eswatini",
+    "flag": "🇸🇿",
+    "kind": "discovery",
+    "title": "दुनिया की सबसे पुरानी खदान का लाल राज़",
+    "teaser": "एस्वातिनी के पहाड़ों में छिपी एक गुफा, जहाँ ४३,००० साल पहले इंसान ने रंग के लिए ज़मीन का सीना चीरा था।",
+    "story": [
+      "मलबिंदि की ठंडी हवाएँ जब बोम्बू पहाड़ियों की ढलानों को छूकर गुज़रती हैं, तो लाल मिट्टी की एक सोंधी महक हवा में तैरने लगती है। दूर से देखने पर पर्वत की आकृति ढलते सूरज की छाँव में सोए हुए शेर जैसी दिखाई देती है। यह एस्वातिनी के उस हिस्से की बात है, जहाँ पहाड़ अपनी आगोश में युगों पुराना राज़ छिपाए बैठे हैं। क्या आपने कभी सोचा है कि इंसान ने ज़मीन का सीना फाड़कर पहली बार खनिज कब निकाला होगा?",
+      "अधिकांश लोग समझते हैं कि खदानों की शुरुआत सोने या हीरे की खोज के साथ हुई होगी। लेकिन अगर इतिहास की परतें पलटें, तो सच इससे कहीं ज़्यादा गहरा और हैरान कर देने वाला निकलता है। यह कहानी हमें हज़ारों साल पीछे उस दौर में ले जाती है, जब दुनिया में न कोई साम्राज्य था और न ही राजा-महाराजा।",
+      "एस्वातिनी की उत्तर-पश्चिमी सीमा पर बनी 'लायन कावेर्न' नाम की गुफा में जब आप कदम रखते हैं, तो चट्टानों का रंग चटख लाल दिखाई देता है। यह कोई आम पत्थर नहीं, बल्कि हेमाटाइट यानी लोहे का अयस्क है। यहाँ की मिट्टी में एक असीम चमक है, जो हज़ारों साल बीत जाने के बाद भी फ़ीकी नहीं पड़ी। इतिहासकार मानते हैं कि यह दुनिया की सबसे पुरानी जानी गई खदान है।",
+      "सोचिए, आज से लगभग ४३,००० साल पहले, जब इंसान पत्थरों के औज़ार ही बनाना सीख रहा था, तब वह इस गुफा में उतरा था। पर सवाल यह है कि वे किस चीज़ की तलाश में इतनी गहराई में उतर रहे थे? वे सोने या लोहे के लिए नहीं, बल्कि चटख लाल रंग के 'गेरू' की खोज में आए थे। उस ज़माने के इंसानों के लिए यह लाल रंग केवल एक रंग नहीं, बल्कि जीवन और आस्था का प्रतीक था।",
+      "आदिम दौर में लाल गेरू का इस्तेमाल शरीर पर चित्रकारी करने, गुफाओं की दीवारों पर कलाकृतियाँ बनाने और अंतिम संस्कार जैसे पवित्र रीति-रिवाज़ों के लिए किया जाता था। इस चमकीले लाल रंग को हासिल करने के लिए प्राचीन लोगों ने पत्थरों के भारी हथौड़ों से कड़ी मेहनत की। उन्होंने पहाड़ का सीना तोड़कर गुफा के भीतर गहरी सुरंगें तैयार कर दीं।",
+      "बीसवीं सदी के छठे दशक में, यानी १९६० के दशक में जब पुरातत्वविदों की टीम पीटर बोमोंट की अगुआई में यहाँ पहुँची, तो वे हैरान रह गए। गुफा के भीतर से पत्थरों की कुल्हाड़ियाँ, गेरू पीसने वाले सिल-बट्टे और कोयले के अवशेष मिले। जब रेडियोकार्बन डेटिंग विधि से कोयले की जाँच की गई, तो वैज्ञानिक समुदाय दंग रह गया। इस खदान की उम्र ४०,००० साल से भी ज़्यादा पुरानी निकली, जो मानव इतिहास के स्थापित सिद्धांतों को चुनौती दे रही थी।",
+      "कल्पना कीजिए, रात के सन्नाटे में गुफा के भीतर जलती मशालों की मद्धम रोशनी और पत्थरों के टकराने की आवाज़। हिरण की खाल पहने प्राचीन खनिक एक-दूसरे को पत्थर के औज़ार थमा रहे होंगे। उनके चेहरे पर लाल गेरू का गुलाल लगा होगा और आँखों में प्रकृति के रहस्यों को समझने की जिज्ञासा।",
+      "एस्वातिनी की यह भूमि हमेशा से अपनी प्राकृतिक सुंदरता और समृद्ध परंपराओं के लिए जानी जाती है। यहाँ की उबड़-खाबड़ चोटियाँ, हरी-भरी घाटियाँ और उड़ती हुई लाल धूल इस ज़मीन को एक अनोखा चरित्र देती हैं। 'ङ्वेन्या' शब्द का स्थानीय भाषा में अर्थ होता है 'मगरमच्छ', क्योंकि पास के पहाड़ का आकार मगरमच्छ जैसा दिखता है। पर इस मगरमच्छ रूपी पहाड़ के भीतर प्राचीन शेर जैसी गुफा सोई हुई है।",
+      "समय बीतता गया, सदियाँ आईं और चली गईं, पर लायन कावेर्न की दीवारों पर लगे खरोंच के निशान आज भी वैसे ही सुरक्षित हैं। प्राचीन खनिकों ने यहाँ से टन के हिसाब से लाल अयस्क निकाला, जिससे साबित होता है कि यह कोई इत्तेफ़ाक नहीं बल्कि एक संगठित प्रयास था। यह इस बात का सीधा प्रमाण है कि प्राचीन इंसान के पास भी योजना बनाने और तकनीकी सोच की अद्भुत क्षमता थी।",
+      "आज ङ्वेन्या माइन को यूनेस्को की संभावित विश्व धरोहर सूची में शामिल किया गया है। पर्यटक जब यहाँ आते हैं, तो शांति से भरी उस गुफा को देखकर स्तब्ध रह जाते हैं। वहाँ की ठंडी हवा में आज भी एक अजीब-सा सुकून और हज़ारों साल पुराना इतिहास महसूस होता है। यह जगह केवल पत्थरों की खदान नहीं, बल्कि मानव चेतना की शुरुआती पदचाप है।",
+      "जब आप एस्वातिनी की उस लाल मिट्टी को हाथ में लेते हैं, तो महसूस होता है कि इंसान की खूबसूरत चीज़ों को पाने की चाहत कितनी पुरानी है। अपने वजूद को रंगों से सजाने की वह ललक आज भी हमारे भीतर वैसी ही ज़िंदा है। पहाड़ खामोश हैं, पर वे हमें याद दिलाते हैं कि हमारी जड़ें कितनी गहरी और प्राचीन हैं।"
+    ],
+    "why": "ङ्वेन्या (लायन कावेर्न) को दुनिया की सबसे प्राचीन खदान माना जाता है, जहाँ ४०,००० साल से भी पहले लाल गेरू के लिए खनन किया गया था। यह खोज साबित करती है कि प्राचीन मानव समाज के पास प्रतीकात्मक सोच, कलात्मक रुचि और संगठित खनन का ज्ञान बहुत पहले से मौजूद था।",
+    "where": "यह खदान एस्वातिनी के उत्तर-पश्चिम में दक्षिण अफ़्रीका की सीमा के पास ङ्वेन्या (Ngwenya) पहाड़ियों में स्थित है। आज यहाँ का आगंतुक केंद्र (Visitor Centre) और लायन कावेर्न पर्यटकों और शोधकर्ताओं के लिए एक संरक्षित ऐतिहासिक स्थल के रूप में मौजूद हैं।",
+    "truth": "लायन कावेर्न का खनन इतिहास और उसकी रेडियोकार्बन डेटिंग प्रामाणिक पुरातात्विक अध्ययनों (जैसे पीटर बोमोंट के उत्खनन कार्य) से पूरी तरह प्रमाणित है। गुफा में प्राचीन खनिकों के रहन-सहन और अनुष्ठानों के विवरण पुरातात्विक अवशेषों के आधार पर किए गए ऐतिहासिक विश्लेषण पर आधारित हैं।",
+    "info": [
+      [
+        "राजधानी",
+        "मबाबाने (प्रशासनिक) और लोबाम्बा (शाही/विधायी)"
+      ],
+      [
+        "भाषा",
+        "स्वाज़ी (siSwati) और अंग्रेज़ी"
+      ],
+      [
+        "मुद्रा",
+        "लीलांगेनी (SZL)"
+      ],
+      [
+        "खास बात",
+        "एस्वातिनी अफ़्रीका का अंतिम निरंकुश राजशाही वाला देश है, जो अपनी जीवित सांस्कृतिक परंपराओं और खूबसूरत पहाड़ी दृश्यों के लिए प्रसिद्ध है।"
+      ]
+    ],
+    "image_queries": [
+      "Ngwenya Mine Lion Cavern Eswatini hematite",
+      "Bomvu Ridge Ngwenya iron ore Eswatini"
+    ],
+    "source_queries": [
+      "Ngwenya Mine",
+      "Lion Cavern Eswatini ancient mining",
+      "Peter Beaumont archaeology Ngwenya"
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          0
+        ],
+        "h": {
+          "hi": "बोम्बू पहाड़ियों का सन्नाटा",
+          "en": "Silence of the Bomvu Ridge"
+        },
+        "q": "Eswatini red soil hills landscape"
+      },
+      {
+        "p": [
+          1,
+          1
+        ],
+        "h": {
+          "hi": "सोने से पुराना इतिहास",
+          "en": "History Older Than Gold"
+        },
+        "q": "prehistoric human rock art ochre"
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "लायन कावेर्न का लाल रंग",
+          "en": "Red Rocks of Lion Cavern"
+        },
+        "q": "Ngwenya mine Eswatini cavern"
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "४३,००० साल पुराना साक्ष्य",
+          "en": "43,000 Years Old Evidence"
+        },
+        "q": "red ochre pigment powder",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Links_gebrannte_Siena%2C_rechts_nat%C3%BCrliche.JPG/960px-Links_gebrannte_Siena%2C_rechts_nat%C3%BCrliche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Links_gebrannte_Siena,_rechts_nat%C3%BCrliche.JPG",
+          "en": "Burnt sienna (darker) and raw sienna (paler)",
+          "hi": "🇸🇿 Eswatini: Links gebrannte Siena, rechts natürliche",
+          "credit": "User:A,Ocram, CC0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "आदिम हथौड़े और सुरंगें",
+          "en": "Primitive Hammers and Tunnels"
+        },
+        "q": "stone age tools hammer stone",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Stone_tools%2C_Neolithic_or_Copper_Age%2C_City_of_Prague_Museum%2C_175541.jpg/960px-Stone_tools%2C_Neolithic_or_Copper_Age%2C_City_of_Prague_Museum%2C_175541.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Stone_tools,_Neolithic_or_Copper_Age,_City_of_Prague_Museum,_175541.jpg",
+          "en": "Basic types of stone tools: knives, axes, a hammer-axe and a hammerstone. Neolithic or Copper Age. The City of Prague Museum.",
+          "hi": "🇸🇿 Eswatini: Stone tools, Neolithic or Copper Age, City of Prague Museum, 175541",
+          "credit": "Zde, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "पीटर बोमोंट की खोज",
+          "en": "Peter Beaumont's Discovery"
+        },
+        "q": "archaeological excavation artifacts stone tools"
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "मशालों की रोशनी में खनिक",
+          "en": "Miners in Torchlight"
+        },
+        "q": "ancient cave torch light shadow"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "ङ्वेन्या की मगरमच्छ पर्वतमाला",
+          "en": "Crocodile Ridge of Ngwenya"
+        },
+        "q": "Ngwenya mountains Eswatini scenery"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "संगठित खनन की निशानी",
+          "en": "Marks of Organized Mining"
+        },
+        "q": "ancient quarry stone walls",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Stone_Walls_below_Moel_y_Faen_-_geograph.org.uk_-_351486.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Stone_Walls_below_Moel_y_Faen_-_geograph.org.uk_-_351486.jpg",
+          "en": "Stone Walls below Moel y Faen - geograph.org.uk - 351486",
+          "hi": "🇸🇿 Eswatini: Stone Walls below Moel y Faen - geograph.org.uk - 351486",
+          "credit": "John S Turner, CC BY-SA 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "यूनेस्को धरोहर की पुकार",
+          "en": "Echoes of UNESCO Heritage"
+        },
+        "q": "Ngwenya mine Eswatini site"
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "मानव चेतना की जड़ें",
+          "en": "Roots of Human Consciousness"
+        },
+        "q": "red earth clay hand dirt"
+      }
+    ],
+    "tiles_n": 11,
+    "en": {
+      "title": "The Crimson Secret of the World's Oldest Mine",
+      "teaser": "Hidden within the mountains of Eswatini lies a cave where humans split the earth 43,000 years ago—not for metal, but for the sacred glow of color.",
+      "story": [
+        "When the crisp winds sweep across the slopes of the Bomvu Ridge, a rich, earthy scent of red soil drifts through the air. From afar, beneath the golden hues of the setting sun, the mountain silhouette resembles a sleeping lion. This is Eswatini, a land where rugged peaks cradle secrets older than memory. Have you ever wondered when humans first tore open the chest of the Earth to extract its hidden treasures?",
+        "Most people assume that mining began with a feverish quest for gold or diamonds. Yet if you peel back the layers of history, the truth turns out to be far deeper and much more astonishing. This story transports us back tens of thousands of years—to an era long before empires rose, long before kings and emperors ever walked the earth.",
+        "Step inside Lion Cavern, nestled along Eswatini’s northwestern border, and the rock walls greet you with a brilliant shade of crimson. These are no ordinary stones; they are rich deposits of hematite, a glittering iron ore. Even after millennia, the soil retains a boundless shimmer that has never faded. Historians consider this cavern to be the oldest known mine on Earth.",
+        "Imagine venturing into the depths of this cave roughly 43,000 years ago, at a time when humans were still perfecting basic stone tools. But what drove them to plunge into such darkness? It was neither gold nor metal for tools, but a vivid red pigment—ochre. To those ancient people, this crimson dust was far more than a simple color; it was a sacred symbol of life, ritual, and spiritual faith.",
+        "In that prehistoric dawn, red ochre was used for body painting, etching art onto cave walls, and conducting sacred funeral rites. To claim this radiant red earth, early miners labored tirelessly with heavy stone hammers. Chiseling away at the mountain’s heart, they carved deep, hollowed-out tunnels inside the cliff.",
+        "In the 1960s, an archaeological team led by Peter Beaumont arrived at the site and was stunned by what lay inside. They unearthed stone axes, grinding stones dusted with ochre, and charred charcoal remains. When radiocarbon dating was performed on the charcoal, the scientific world was left speechless: the mine was over 40,000 years old, completely shattering established timelines of human history.",
+        "Picture the scene in the stillness of night: flickering torches casting warm shadows against the cavern walls as stone strikes stone. Ancient miners clad in animal hides pass heavy hand-axes to one another, their faces smeared with glowing red powder, their eyes bright with curiosity and reverence for the mysteries of nature.",
+        "This land of Eswatini has long been renowned for its wild beauty and rich heritage. Rugged peaks, lush valleys, and swirls of fine red dust give the terrain a character unlike anywhere else. In the local language, the word 'Ngwenya' means 'crocodile,' named after a nearby mountain that resembles a lurking reptile. Yet nestled within this crocodile-shaped ridge sleeps the ancient cavern named after a lion.",
+        "Centuries turned into millennia, but the pick-marks carved into the walls of Lion Cavern remain preserved to this day. Ancient miners extracted tons of red hematite from this hill, proving that their work was no random endeavor, but a highly organized, deliberate operation. It stands as direct evidence of early humanity's remarkable capacity for planning and technical ingenuity.",
+        "Today, the Ngwenya Mine is recognized on UNESCO's tentative World Heritage list. Visitors who travel here are left awestruck by the serene stillness of the cavern. In its cool mountain breeze lingers a tranquil echo of tens of thousands of years of human heritage. This site is not merely a rock quarry; it is the imprint of humanity's earliest awakening.",
+        "Holding a handful of Eswatini’s red earth, one realizes just how ancient our desire for beauty and expression truly is. That innate yearning to adorn our lives with color burns as brightly today as it did tens of thousands of years ago. The mountains may stand silent, but they whisper a reminder of how deeply rooted and ancient our shared human journey really is."
+      ],
+      "why": "Ngwenya (Lion Cavern) is recognized as the world's oldest known mine, where red hematite ochre was systematically extracted over 40,000 years ago. This discovery proved that early human societies possessed symbolic thought, aesthetic appreciation, and organized engineering capabilities much earlier than previously believed.",
+      "where": "Located in the Ngwenya Mountains of northwestern Eswatini, near the South African border. The site features a dedicated Visitor Centre and the preserved Lion Cavern accessible to researchers and travelers.",
+      "truth": "The antiquity and mining history of Lion Cavern are fully authenticated through archaeological excavations conducted by Peter Beaumont and subsequent radiocarbon dating of organic artifacts found inside the tunnels.",
+      "info": [
+        [
+          "Capital",
+          "Mbabane (administrative) and Lobamba (royal/legislative)"
+        ],
+        [
+          "Language",
+          "siSwati and English"
+        ],
+        [
+          "Currency",
+          "Lilangeni (SZL)"
+        ],
+        [
+          "Key Fact",
+          "Eswatini is Africa's last remaining absolute monarchy, famous for its living cultural heritage and scenic mountain landscapes."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Ngwenya Mine",
+        "url": "https://en.wikipedia.org/wiki/Ngwenya_Mine",
+        "publisher": "Wikipedia",
+        "note": "The Ngwenya Mine is located on Bomvu Ridge, northwest of Mbabane and near the northwestern border of Eswatini (Swaziland)."
+      },
+      {
+        "title": "Mining",
+        "url": "https://en.wikipedia.org/wiki/Mining",
+        "publisher": "Wikipedia",
+        "note": "Mining is the extraction of geological materials and minerals from Earth's surface.",
+        "hi_url": "https://hi.wikipedia.org/wiki/खनन"
+      },
+      {
+        "title": "Upper Paleolithic",
+        "url": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+        "publisher": "Wikipedia",
+        "note": "The Upper Paleolithic (or Upper Palaeolithic) is the third and last subdivision of the Paleolithic or Old Stone Age.",
+        "hi_url": "https://hi.wikipedia.org/wiki/उत्तर_पुरापाषाण_काल"
       }
     ],
     "story_version": 2
