@@ -16669,7 +16669,15 @@
           "hi": "बाल्टिक वे की मानव शृंखला",
           "en": "The Baltic Way Human Chain"
         },
-        "q": "Baltic Way human chain 1989"
+        "q": "Baltic Way human chain 1989",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Baltic_Way_in_Moteris_magazine.jpeg/960px-Baltic_Way_in_Moteris_magazine.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Baltic_Way_in_Moteris_magazine.jpeg",
+          "en": "Baltic Way in Moteris magazine",
+          "hi": "🇪🇪 Estonia: Baltic Way in Moteris magazine",
+          "credit": "L. Vasauskas, CC BY-SA 4.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -17012,6 +17020,269 @@
         "publisher": "Wikipedia",
         "note": "The Upper Paleolithic (or Upper Palaeolithic) is the third and last subdivision of the Paleolithic or Old Stone Age.",
         "hi_url": "https://hi.wikipedia.org/wiki/उत्तर_पुरापाषाण_काल"
+      }
+    ],
+    "story_version": 2
+  },
+  {
+    "day": 58,
+    "date": "2026-12-25",
+    "country": "Ethiopia",
+    "flag": "🇪🇹",
+    "kind": "discovery",
+    "title": "काफ़ा की पहाड़ियों का वो लाल फल",
+    "teaser": "एक गड़रिये की बकरियाँ अचानक नाचने क्यों लगीं? इस छोटे से राज़ ने दुनिया को जगाने वाला नया पेय दिया।",
+    "story": [
+      "लाल-मिट्टी के टेढ़े-मेढ़े रास्तों और घने हरे जंगलों से ढकी काफ़ा की ऊँची पहाड़ियों पर ठंडी हवा चल रही थी। दूर तक फैली झाड़ियों के बीच भेड़ों और बकरियों के गलों में बँधी घंटी की आवाज़ रह-रहकर गूँज रही थी। आस-पास की शांति में परिंदों की चहचहाहट घुली हुई थी। इसी शांत माहौल में सदियों पहले एक ऐसा राज़ छिपा था, जिसने आगे चलकर पूरी दुनिया की दिनचर्या ही बदल दी।",
+      "इथियोपिया के इस पहाड़ी इलाके में काल्दी नाम का एक युवा गड़रिया रोज़ की तरह अपनी बकरियों को चराने निकला था। सूरज धीरे-धीरे ढल रहा था और काल्दी अपनी बकरियों को वापस इकट्ठा करने की कोशिश कर रहा था। तभी उसकी नज़र अपनी कुछ बकरियों पर पड़ी जो आम दिनों की तरह शांत नहीं थीं। वे अजब-सी ताज़गी में इधर-उधर फुदक रही थीं और हवा में छलांगें लगा रही थीं।",
+      "काल्दी हैरान था कि हमेशा शांत रहने वाली ये बेज़ुबान बकरियाँ अचानक इतनी फुर्तीली कैसे हो गईं। उसने ध्यान से देखा कि वे एक ख़ास झाड़ी की चमकदार हरी पत्तियों के बीच लगे छोटे-छोटे लाल फलों को बड़े चाव से चबा रही थीं। वे फल दिखने में किसी छोटी चेरी की तरह लाल और रसीले लग रहे थे। काल्दी ने उस दिन अपनी बकरियों पर देर तक नज़र रखी और पाया कि वे रात भर जागी रहीं।",
+      "अगले दिन काल्दी से रहा नहीं गया। उसने सोचा कि आख़िर इस छोटे से लाल फल में ऐसा क्या जादू है? उसने थोड़ा संकोच करते हुए झाड़ी से कुछ पके हुए लाल फल तोड़े और उन्हें चबा लिया। फल का स्वाद थोड़ा मीठा और थोड़ा कसैला था, लेकिन कुछ ही पलों में उसे अपने शरीर में एक अनोखी ताज़गी महसूस होने लगी।",
+      "उसकी दिन भर की थकान छूमंतर हो चुकी थी और आलस का नामोनिशान नहीं बचा था। ऐसा लग रहा था मानो उसकी रगों में एक नई ऊर्जा दौड़ गई हो। काल्दी की ख़ुशी का ठिकाना न रहा और वह भी अपनी बकरियों के साथ गुनगुनाते हुए नाचने लगा। उस दूरदराज़ पहाड़ी पर एक मामूली गड़रिये और उसकी बकरियों का यह अनोखा जश्न जारी था।",
+      "काल्दी इस चमत्कार को सिर्फ़ अपने तक नहीं रखना चाहता था। उसने लाल फलों से भरी कुछ टहनियाँ तोड़ीं और पास के एक ईसाई मठ की ओर दौड़ पड़ा। वहाँ पहुँचकर उसने मठ के मुख्य साधु को यह पूरी बात बताई कि कैसे इन फलों ने उसकी सुस्ती मिटा दी। उसे उम्मीद थी कि साधु महाराज इस खोज की तारीफ़ करेंगे।",
+      "लेकिन साधु ने काल्दी की बात सुनकर माथा ठनक लिया। उस ज़माने में अनजान चीज़ों को अक्सर किसी जादुई या अवांछित असर से जोड़कर देखा जाता था। साधु ने इन फलों को 'गड़बड़ चीज़' समझा और डर के मारे उन्हें जलती हुई अँगीठी में फेंक दिया। काल्दी बेबस खड़ा देखता रहा कि उसके लाए फल आग की लपटों में समा रहे थे।",
+      "लेकिन तभी एक अद्भुत घटना घटी। जैसे-जैसे वे लाल फल और उनके बीज़ आग की तपिश में भुनने लगे, मठ के उस ठंडे पत्थरों वाले कमरे में एक सोंधी, सम्मोहक ख़ुशबू फैलने लगी। वह सुगंध इतनी भीनी और अनोखी थी कि वहाँ मौजूद सभी साधु मंत्रमुग्ध होकर अँगीठी के पास खिंचे चले आए। धुएँ ने उस कमरे का माहौल ही बदल दिया था।",
+      "साधुओं ने तुरंत जलते हुए कोयलों से उन भुने हुए बीजों को बाहर निकाला। उन्होंने बीजों को कुचला और उन्हें गरम पानी के एक बर्तन में डाल दिया ताकि उस मनभावन ख़ुशबू को पानी में समेटा जा सके। जब पानी का रंग गहरा भूरा और काला होने लगा, तो उन्होंने उस गरम तरल को थोड़ा-सा चखा।",
+      "वह कड़वा पर तरोताज़ा करने वाला घूंट पेट में जाते ही साधुओं की आँखें खुल गईं। उन्होंने पाया कि इस पेय को पीने के बाद देर रात तक चलने वाली प्रार्थनाओं में उन्हें नींद या सुस्ती नहीं आती थी। इस तरह काफ़ा के जंगलों से निकला वह फल मठ की दीवारों से होता हुआ इंसानी सभ्यता का पसंदीदा पेय बनने की राह पर निकल पड़ा।",
+      "इथियोपिया में इस पेय को 'बूना' कहा गया, जिसे आज दुनिया कॉफ़ी के नाम से जानती है। माना जाता है कि 'कॉफ़ी' शब्द की उत्पत्ति भी इथियोपिया के इसी 'काफ़ा' क्षेत्र के नाम से हुई थी। यहाँ के लोगों के लिए यह सिर्फ़ एक पेय नहीं, बल्कि मेहमाननवाज़ी और अपनापे की सदियों पुरानी पहचान बन गया।",
+      "आज भी इथियोपिया के घरों में 'बूना सेरेमनी' यानी कॉफ़ी समारोह बड़ी आत्मीयता से आयोजित किया जाता है। ज़मीन पर ताज़ी हरी घास बिछाई जाती है और लोबान की धूप जलाई जाती है। घर की महिलाएँ मिट्टी के ख़ास बर्तन 'जबेना' में ताज़ी भुनी कॉफ़ी उबालती हैं और पड़ोसियों को बड़े प्यार से पिलाती हैं।",
+      "काल्दी और उसकी नाचती बकरियों की यह दास्तान भले ही लोककथाओं के ज़रिए हम तक पहुँची हो, पर इसमें छिपा सच आज हर सुबह साबित होता है। जब भी आप किसी गरम कॉफ़ी के कप की ख़ुशबू महसूस करते हैं, तो ज़रा सोचिए। उस एक घूंट के पीछे इथियोपिया की उन धुंधली पहाड़ियों की सदियों पुरानी एक अनोखी खोज छिपी है।"
+    ],
+    "why": "यह कहानी इथियोपियाई संस्कृति और वैश्विक इतिहास दोनों में बेहद ख़ास है क्योंकि यह दुनिया के सबसे लोकप्रिय पेय 'कॉफ़ी' की शुरुआत से जुड़ी है। यह दर्शाती है कि कैसे एक साधारण गड़रिये के बारीक निरीक्षण ने दुनिया भर की सामाजिक और खान-पान की आदतों को हमेशा के लिए बदल दिया।",
+    "where": "यह परंपरा आज भी इथियोपिया के हर गाँव और शहर में 'इथियोपियन कॉफ़ी सेरेमनी' के रूप में जीवंत है। इसके अलावा इथियोपिया के दक्षिण-पश्चिमी क्षेत्र 'काफ़ा' (Kaffa) के घने जंगलों में आज भी जंगली कॉफ़ी के ऐतिहासिक पौधे देखे जा सकते हैं।",
+    "truth": "गड़रिये काल्दी और उसकी नाचती बकरियों की कहानी मुख्य रूप से एक प्रसिद्ध लोककथा है, जिसका पहला लिखित ज़िक्र 17वीं सदी के यूरोपीय ग्रंथों में मिलता है। हालाँकि, वनस्पति विज्ञान और इतिहास इस बात की पुष्टि करते हैं कि कॉफ़ी (अरेबिका) का मूल स्थान इथियोपिया का काफ़ा क्षेत्र ही है और यहीं से इसके इस्तेमाल की शुरुआत हुई थी।",
+    "info": [
+      [
+        "राजधानी",
+        "अदिस अबाबा"
+      ],
+      [
+        "भाषा",
+        "अम्हार्रिक"
+      ],
+      [
+        "मुद्रा",
+        "इथियोपियाई बिर (ETB)"
+      ],
+      [
+        "खास बात",
+        "इथियोपिया अफ्रीका का अकेला देश है जो कभी गुलाम नहीं बना और इसका अपना 13 महीनों का कैलेंडर है।"
+      ]
+    ],
+    "image_queries": [
+      "Ethiopian coffee ceremony traditional Jebena pot roasting beans",
+      "Kaffa region Ethiopia green mountains wild coffee forest"
+    ],
+    "source_queries": [
+      "Kaldi coffee legend",
+      "History of coffee Ethiopia Kaffa",
+      "Ethiopian coffee ceremony"
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          1
+        ],
+        "h": {
+          "hi": "काफ़ा की हरी पहाड़ियाँ",
+          "en": "The Mist-Shrouded Hills of Kaffa"
+        },
+        "q": "Kaffa highlands Ethiopia green hills"
+      },
+      {
+        "p": [
+          2,
+          3
+        ],
+        "h": {
+          "hi": "जादुई लाल फल",
+          "en": "The Magic Red Berries"
+        },
+        "q": "red coffee cherries branch Ethiopia"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "बकरियों का अनोखा नाच",
+          "en": "The Shepherd's Dancing Flock"
+        },
+        "q": "Ethiopian shepherd goats highlands"
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "ईसाई मठ की यात्रा",
+          "en": "Journey to the Monastery"
+        },
+        "q": "ancient Ethiopian monastery building",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Frescoes%2C_Monastery_of_Saint_Moses_the_Abyssinian%2C_Mar_Musa_or_Deir_Mar_Musa_al-Habashi%2C_Nabk%2C_approximately_80_kilometers_north_of_Damascus%2C_Syria_-_1.jpg/960px-Frescoes%2C_Monastery_of_Saint_Moses_the_Abyssinian%2C_Mar_Musa_or_Deir_Mar_Musa_al-Habashi%2C_Nabk%2C_approximately_80_kilometers_north_of_Damascus%2C_Syria_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Frescoes,_Monastery_of_Saint_Moses_the_Abyssinian,_Mar_Musa_or_Deir_Mar_Musa_al-Habashi,_Nabk,_approximately_80_kilometers_north_of_Damascus,_Syria_-_1.jpg",
+          "en": "Frescoes, Monastery of Saint Moses the Abyssinian, Mar Musa or Deir Mar Musa al-Habashi, Nabk, approximately 80 kilometers north of Damascus, Syria - 1",
+          "hi": "🇪🇹 Ethiopia: Frescoes, Monastery of Saint Moses the Abyssinian, Mar Musa or Deir Mar Musa al-Habashi, Nabk, approximately 80 kilometers north of Damascus, Syria - 1",
+          "credit": "James Gordon from Los Angeles, California, USA, CC BY 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "आग में समाए बीज़",
+          "en": "Berries Cast into the Fire"
+        },
+        "q": "wood fire hearth stone room"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "सम्मोहक सोंधी ख़ुशबू",
+          "en": "The Enchanting Aroma of Roasted Beans"
+        },
+        "q": "roasting coffee beans traditional fire"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "पहला गरम काढ़ा",
+          "en": "Brewing the First Cup"
+        },
+        "q": "traditional Ethiopian coffee brewing pot"
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "जागी हुई रातें",
+          "en": "Midnight Vigil of the Monks"
+        },
+        "q": "Ethiopian monks praying night"
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "'काफ़ा' से बनी कॉफ़ी",
+          "en": "From Kaffa to Buna"
+        },
+        "q": "Ethiopian coffee beans fresh",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Women_preparing_coffee_for_sale.jpg/960px-Women_preparing_coffee_for_sale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Women_preparing_coffee_for_sale.jpg",
+          "en": "This is an image of \"African people at work\" from",
+          "hi": "🇪🇹 Ethiopia: Women preparing coffee for sale",
+          "credit": "Nele Groosman, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          11,
+          11
+        ],
+        "h": {
+          "hi": "'बूना' सेरेमनी की परंपरा",
+          "en": "The Ethiopian Buna Ceremony"
+        },
+        "q": "Ethiopian coffee ceremony jebena",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ethiopian_coffee_ceremony_jebena_and_finjan.jpg/960px-Ethiopian_coffee_ceremony_jebena_and_finjan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_coffee_ceremony_jebena_and_finjan.jpg",
+          "en": "Ethiopian coffee ceremony",
+          "hi": "🇪🇹 Ethiopia: Ethiopian coffee ceremony jebena and finjan",
+          "credit": "Miraethiopia, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          12,
+          12
+        ],
+        "h": {
+          "hi": "सदियों पुराना एक घूँट",
+          "en": "A Century-Old Legacy in Every Sip"
+        },
+        "q": "steam hot coffee cup morning"
+      }
+    ],
+    "tiles_n": 13,
+    "en": {
+      "title": "The Red Berries of the Kaffa Highlands",
+      "teaser": "Why did a shepherd’s goats suddenly start dancing? This little secret gave the world its ultimate wake-up drink.",
+      "story": [
+        "A crisp, cool breeze swept across the high hills of Kaffa, a land carpeted in dense green forests and crisscrossed by winding red-dirt trails. Through the quiet expanse, the chiming of bells tied around the necks of grazing sheep and goats echoed against the soft chirping of wild birds. Hidden within this tranquil wilderness centuries ago lay a secret that would eventually reshape the daily rhythms of the entire world.",
+        "In this mountainous stretch of Ethiopia, a young shepherd named Kaldi was out tending his herd as he did every day. As the sun began its slow descent, Kaldi tried to gather his animals to head home. But his gaze fell upon a few of his goats who were far from their usual calm selves. Fueled by a strange, newfound vitality, they were prancing about and leaping high into the air.",
+        "Kaldi watched in astonishment, wondering how these normally quiet creatures had suddenly grown so energetic. Looking closely, he noticed them eagerly munching on small red berries nestled among the glossy green leaves of a particular shrub. The fruits looked like tiny, juicy cherries. Kaldi kept a close watch on his herd for the rest of the evening and discovered that the goats stayed awake and restless all through the night.",
+        "By the next day, Kaldi could no longer contain his curiosity. What magic did these little red berries hold? Overcoming his hesitation, he plucked a few ripe berries from the bush and chewed them. The taste was slightly sweet and astringent, but within moments, an extraordinary feeling of refreshment washed over his body.",
+        "His day-long fatigue vanished instantly, leaving not a trace of sluggishness behind. It felt as though a fresh wave of energy was coursing through his veins. Overjoyed, Kaldi began singing and dancing right alongside his goats. There on that remote hillside, a humble shepherd and his flock shared an improbable, joy-filled celebration.",
+        "Kaldi had no intention of keeping this miracle to himself. Snapping off a few branches laden with the red berries, he sprinted toward a nearby Christian monastery. Upon arrival, he recounted the entire story to the chief monk, explaining how the fruit had banished his exhaustion. He fully expected the abbot to praise his remarkable discovery.",
+        "But the monk frowned upon hearing Kaldi's tale. In those times, unfamiliar phenomena were often viewed with suspicion, suspected of being tied to dark or forbidden forces. Deeming the berries an evil influence, the monk cast them into a blazing brazier out of fear. Kaldi stood helpless, watching his prized discovery consumed by the flames.",
+        "Yet, right then, something extraordinary occurred. As the red berries and their seeds began to roast in the heat of the fire, an inviting, rich aroma drifted through the cold stone room of the monastery. The fragrance was so warm and intoxicating that every monk present was drawn toward the hearth as if enchanted. The fragrant smoke instantly transformed the atmosphere of the chamber.",
+        "The monks quickly raked the roasted seeds out of the glowing coals. They crushed the seeds and stirred them into a pot of boiling water, eager to capture that magical aroma in liquid form. As the water turned a deep, dark brown, they cautiously took a sip of the warm brew.",
+        "That bitter yet invigorating sip opened the monks' eyes—literally and spiritually. They realized that drinking this dark elixir kept sleep and drowsiness at bay during their late-night prayer vigils. And so, the humble berry of Kaffa’s forests crossed the monastery threshold, embarking on a journey to become human civilization's most cherished beverage.",
+        "In Ethiopia, this drink came to be called 'Buna,' known to the modern world today as coffee. It is widely believed that the word 'coffee' itself originated from the name of this very region—Kaffa. For the people of Ethiopia, it became far more than just a drink; it grew into an age-old symbol of warmth, community, and hospitality.",
+        "Even today, the traditional 'Buna Ceremony' is held with deep affection in Ethiopian homes. Fresh green grass is scattered across the floor, and frankincense fills the air with fragrant smoke. The women of the household roast fresh coffee beans and brew them in a classic clay pot called a 'Jebena', serving the steaming brew with love to neighbors and guests.",
+        "Though the legend of Kaldi and his dancing goats reaches us through folklore, the truth at its heart is proven anew every morning. Whenever you catch the inviting aroma of a hot cup of coffee, pause for a moment. Behind that single sip lies a centuries-old discovery from the mist-shrouded hills of Ethiopia."
+      ],
+      "why": "This story holds immense significance in both Ethiopian culture and global history, as it marks the origin of coffee—the world's most popular beverage. It illustrates how a humble shepherd's keen observation forever transformed global culinary habits and social traditions.",
+      "where": "This tradition lives on daily in every village and town across Ethiopia in the form of the 'Ethiopian Coffee Ceremony.' Furthermore, wild coffee plants can still be found growing naturally in the lush rainforests of Kaffa, a region in southwestern Ethiopia.",
+      "truth": "The tale of Kaldi the shepherd and his dancing goats is primarily a popular legend, first recorded in written form in 17th-century European texts. However, botanical and historical evidence confirms that Coffea arabica originated in the Kaffa region of Ethiopia, where human consumption of the plant first began.",
+      "info": [
+        [
+          "Capital",
+          "Addis Ababa"
+        ],
+        [
+          "Language",
+          "Amharic"
+        ],
+        [
+          "Currency",
+          "Ethiopian Birr (ETB)"
+        ],
+        [
+          "Key Fact",
+          "Ethiopia is the only African nation that was never colonized and operates on its own unique 13-month calendar."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Kaldi",
+        "url": "https://en.wikipedia.org/wiki/Kaldi",
+        "publisher": "Wikipedia",
+        "note": "Kaldi was the name of a legendary goatherd who is credited with discovering coffee in 850 CE, according to popular legend, after which such crop entered the Isl"
+      },
+      {
+        "title": "Coffee production in Ethiopia",
+        "url": "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia",
+        "publisher": "Wikipedia",
+        "note": "Coffee production in Ethiopia  has a long history and remains an important part of the country’s agricultural and economic landscape."
+      },
+      {
+        "title": "Coffee ceremony of Ethiopia and Eritrea",
+        "url": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea",
+        "publisher": "Wikipedia",
+        "note": "The Ethiopian coffee ceremony is a coffee culture practiced in Ethiopia and Eritrea."
       }
     ],
     "story_version": 2
