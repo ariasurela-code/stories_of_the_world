@@ -16895,7 +16895,15 @@
           "hi": "पीटर बोमोंट की खोज",
           "en": "Peter Beaumont's Discovery"
         },
-        "q": "archaeological excavation artifacts stone tools"
+        "q": "archaeological excavation artifacts stone tools",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Archaeological_Excavations_in_the_Clarno_Basin_near_the_Hancock_Field_Station%2C_north-central_Oregon_%28USA%29_1977_%282200313567%29.jpg/960px-Archaeological_Excavations_in_the_Clarno_Basin_near_the_Hancock_Field_Station%2C_north-central_Oregon_%28USA%29_1977_%282200313567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Excavations_in_the_Clarno_Basin_near_the_Hancock_Field_Station,_north-central_Oregon_(USA)_1977_(2200313567).jpg",
+          "en": "Archaeological Excavations in the Clarno Basin near the Hancock Field Station, north-central Oregon (USA) 1977 (2200313567)",
+          "hi": "🇸🇿 Eswatini: Archaeological Excavations in the Clarno Basin near the Hancock Field Station, north-central Oregon (USA) 1977 (2200313567)",
+          "credit": "John Atherton, CC BY-SA 2.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -17285,6 +17293,314 @@
         "note": "The Ethiopian coffee ceremony is a coffee culture practiced in Ethiopia and Eritrea."
       }
     ],
-    "story_version": 2
+    "story_version": 2,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ethiopian_store_in_Landmark_Mall.jpg/960px-Ethiopian_store_in_Landmark_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_store_in_Landmark_Mall.jpg",
+        "en": "Ethiopian store in Landmark Mall",
+        "hi": "🇪🇹 Ethiopia: Ethiopian store in Landmark Mall",
+        "credit": "Ser Amantio di Nicolao, CC BY-SA 4.0",
+        "commons": true
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Aargada_Fiqifuliye_landmark.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Aargada_Fiqifuliye_landmark.png",
+        "en": "Aargada Fiqifuliye landmark",
+        "hi": "🇪🇹 Ethiopia: Aargada Fiqifuliye landmark",
+        "credit": "Nomxinmx3, Public domain",
+        "commons": true
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "date": "2026-12-26",
+    "country": "Fiji",
+    "flag": "🇫🇯",
+    "kind": "culture",
+    "title": "दहकते अंगारों का वरदान",
+    "teaser": "फ़िजी के बेक़ा द्वीप पर दहकते पत्थरों पर बिना जले नंगे पाँव चलने का एक ऐसा रहस्य, जो सदियों से अछूता है।",
+    "story": [
+      "प्रशांत महासागर की नीली लहरें जब फ़िजी के बेक़ा द्वीप की रेत से टकराती हैं, तो नमकीन हवा के साथ धुएँ और जली हुई लकड़ी की सोंधी महक घुल जाती है। दूर से भारी ड्रमों की थाप गूँजती है और ज़मीन में खुदे एक गहरे गड्ढे से आग की लपटें आसमान छूने लगती हैं। वहाँ जमा भीड़ की साँसें थमी होती हैं, क्योंकि कुछ ही पलों में इंसानी पैर उन पत्थरों पर पड़ने वाले हैं जो तपकर सफेद और लाल हो चुके हैं। यह कोई बाज़ीगरी नहीं, बल्कि सदियों पुरानी परंपरा की एक जीवित झलक है।",
+      "फ़िजी में इस परंपरा को 'विलाविलाईरेवो' यानी अंगारों पर चलना कहा जाता है। इसके लिए कई घंटे पहले एक गहरा गोल गड्ढा खोदा जाता है, जिसमें भारी ज्वालामुखी पत्थर और सख्त लकड़ियाँ भरी जाती हैं। आग इतनी भयंकर होती है कि उसके नज़दीक खड़े होना भी नामुमकिन जान पड़ता है। जब लकड़ियाँ जलकर राख हो जाती हैं और केवल तपते हुए पत्थर बचते हैं, तब असली अनुष्ठान का समय आता है।",
+      "इस विस्मयकारी प्रथा के पीछे एक बेहद पुरानी लोककथा जुड़ी है, जो सवाऊ कबीले के पूर्वजों से शुरू होती है। कहा जाता है कि सदियों पहले बेक़ा के नवाकैसेस नामक पहाड़ी गाँव में तुई नैविकालिता नाम का एक निडर शिकारी रहता था। उस दौर में गाँव के बुजुर्ग और किस्सागो 'द्रेद्रे' रात को कहानियाँ सुनाते थे, और सुनने वाले सम्मान स्वरूप उनके लिए कोई न कोई उपहार लाते थे। तुई नैविकालिता ने वादा किया था कि वह किस्सागो के लिए सबसे बेहतरीन भेंट लाएगा।",
+      "शिकार की तलाश में वह घने जंगलों को पार करता हुआ एक दलदली जलधारा के पास पहुँचा। उसका इरादा पत्थरों के नीचे छिपी एक बड़ी 'दावा' यानी बाम मछली पकड़ने का था, जो उस इलाके में स्वादिष्ट मानी जाती थी। उसने कीचड़ भरी एक मांद में हाथ डाला और टटोलने लगा। अचानक उसकी उँगलियों में कोई जीवित चीज़ फँसी, जो छटपटा रही थी।",
+      "तुई नैविकालिता ने जब पूरी ताक़त से उसे बाहर खींचा, तो दंग रह गया। वह कोई मछली नहीं, बल्कि हथेली के आकार का एक बौना आत्मा-देवता था, जिसे स्थानीय भाषा में 'वेली' कहा जाता है। वह जंगल और मिट्टी का एक रहस्यमयी प्राणी था। पकड़े जाते ही वह बौना देवता अपनी जान की भीख माँगने लगा और शिकारी के सामने गिड़गिड़ाने लगा।",
+      "वेली ने शिकारी से कहा कि अगर वह उसे छोड़ दे, तो वह उसे युद्ध में अजेय बना देगा और उसे बेशुमार दौलत देगा। लेकिन तुई नैविकालिता एक स्वाभिमानी योद्धा था, उसने कहा कि उसे ऐसी किसी चीज़ का लालच नहीं। फिर उस आत्मा ने कई अन्य सांसारिक शक्तियाँ देने की बात कही, पर शिकारी अपनी बात पर अड़ा रहा कि वह उसे अपने गाँव ले जाकर किस्सागो को भेंट करेगा।",
+      "जब कोई चारा न बचा, तो बौने देवता ने एक अनोखा प्रस्ताव रखा। उसने कहा कि वह शिकारी और उसके वंशजों को आग पर विजय पाने की शक्ति देगा, जहाँ दहकते हुए अंगारे भी उनके पैरों तले ओस की तरह ठंडे हो जाएँगे। तुई नैविकालिता को पहले तो विश्वास नहीं हुआ। उसने देवता से कहा कि वह पहले अपनी इस बात का प्रमाण देकर दिखाए।",
+      "मान्यता है कि वेली ने तुरंत ज़मीन में एक गड्ढा खोदा, उसमें लकड़ियाँ जलाकर पत्थरों को तपाया और शिकारी का हाथ थाम लिया। दोनों उस धधकते अलाव के बीच चले गए। तुई नैविकालिता ने महसूस किया कि उसके तलवों के नीचे कोई जलन नहीं थी, मानो वह ठंडी और ताज़ा हरी घास पर टहल रहा हो। न उसकी त्वचा झुलसी और न ही कोई छाला पड़ा।",
+      "अपने वादे के अनुसार, आज़ाद होने से पहले बौने देवता ने यह वरदान हमेशा के लिए तुई नैविकालिता और सवाऊ कबीले के उसके सीधे वंशजों को सौंप दिया। उसने हिदायत दी कि यह शक्ति केवल पवित्रता और अनुशासन के साथ ही काम करेगी। तभी से यह विद्या पीढ़ी-दर-पीढ़ी बेक़ा के इस खास कबीले के सीने में दफ़्न रही।",
+      "आज भी जब बेक़ा में यह अनुष्ठान होता है, तो हिस्सा लेने वाले पुरुष कई दिनों तक कड़े नियमों का पालन करते हैं। वे खुद को परिवार से अलग रखते हैं, विशेष भोजन करते हैं और मन को पूरी तरह शांत कर लेते हैं। गाँव के लोग जंगली लताओं की रस्सियों से जलते हुए कोयलों को हटाते हैं और सिर्फ़ खौलते हुए पत्थरों को गड्ढे में छोड़ देते हैं।",
+      "अनुष्ठान के दिन सवाऊ कबीले के पुरुष पारंपरिक पत्तों की पोशाक पहनकर शांत चित्त से आगे बढ़ते हैं। वे एक कतार में उन सफेद तपते पत्थरों पर नंगे पाँव उतरते हैं, जहाँ सामान्य इंसान का पैर पड़ते ही त्वचा जल जाए। वे बिना किसी हड़बड़ाहट के पत्थरों पर कदम रखते हैं, गड्ढे का चक्कर पूरा करते हैं और बाहर आ जाते हैं।",
+      "दुनिया भर के डॉक्टरों और वैज्ञानिकों ने इस घटना की कई बार जाँच की है। चलने से पहले और बाद में उनके पैरों के तलवों को परखा गया, पर वहाँ न तो किसी रसायन का लेप मिला और न ही कोई छाला। विज्ञान कुछ हद तक इसे शांत मन, तलवों की सख्त त्वचा और कुछ खास बेसाल्ट पत्थरों की कम ऊष्मा चालकता से जोड़कर देखता है, मगर पूरी गुत्थी आज भी पूरी तरह नहीं सुलझ पाई है।",
+      "फ़िजी का आधुनिक समाज भले ही आज दुनिया की दौड़ में आगे बढ़ चुका हो, लेकिन बेक़ा के पत्थरों की वह आग अब भी उतनी ही रहस्यमयी है। यह परंपरा लोगों को याद दिलाती है कि प्रकृति और इंसान के बीच कुछ ऐसे रिश्ते हैं, जो तर्क की किताबों से कहीं परे, केवल विश्वास के सहारे सदियों का सफ़र तय करते हैं।"
+    ],
+    "why": "यह कहानी फ़िजी की सबसे प्रसिद्ध और अनोखी सांस्कृतिक परंपरा 'विलाविलाईरेवो' (अंगारों पर चलना) का आधार है। केवल बेक़ा द्वीप के सवाऊ कबीले के लोगों को ही इस परंपरा का मूल संरक्षक माना जाता है, जो इसे दुनिया भर में फ़िजियन संस्कृति की सबसे विस्मयकारी पहचान बनाती है।",
+    "where": "यह परंपरा मुख्य रूप से फ़िजी के बेक़ा द्वीप (खासकर रुकुआ और डाकूबैका जैसे गाँवों) में आज भी जीवित है। इसके अलावा फ़िजी के मुख्य द्वीप विती लेवु के कुछ सांस्कृतिक केंद्रों और विशेष आयोजनों में सवाऊ कबीले के लोगों द्वारा इसका आधिकारिक प्रदर्शन किया जाता है।",
+    "truth": "अंगारों पर चलने की परंपरा और सवाऊ कबीले द्वारा इसे सफलतापूर्वक निभाना एक प्रमाणित सच्चाई है जिसे कई वैज्ञानिकों ने दर्ज किया है। हालाँकि बौने देवता 'वेली' से वरदान मिलने की बात एक पारंपरिक लोककथा है, जिसे कबीले के लोग अपनी आध्यात्मिक उत्पत्ति का आधार मानते हैं।",
+    "info": [
+      [
+        "राजधानी",
+        "सुवा"
+      ],
+      [
+        "भाषा",
+        "अंग्रेज़ी, फ़िजियन, फ़िजी हिंदी"
+      ],
+      [
+        "मुद्रा",
+        "फ़िजियन डॉलर (FJD)"
+      ],
+      [
+        "खास बात",
+        "फ़िजी दक्षिण प्रशांत महासागर में 300 से अधिक द्वीपों का एक देश है, जहाँ भारतीय मूल के लोगों की बड़ी आबादी के कारण फ़िजी हिंदी व्यापक रूप से बोली जाती है।"
+      ]
+    ],
+    "image_queries": [
+      "Fiji firewalking Beqa ceremony",
+      "Beqa island Fiji landscape"
+    ],
+    "source_queries": [
+      "Firewalking in Fiji",
+      "Beqa Island",
+      "Sawau tribe Fiji firewalking"
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          1
+        ],
+        "h": {
+          "hi": "दहकते पत्थरों का अलाव",
+          "en": "The Blazing Stone Pit"
+        },
+        "q": "Beqa firewalking ceremony Fiji",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Die_Sitten_der_V%C3%B6lker-_Liebe%2C_Ehe%2C_Heirat%2C_Geburt%2C_Religion%2C_Aberglaube%2C_Lebensgewohnheiten%2C_Kultureigent%C3%BCmlichkeiten%2C_Tod_und_Bestattung_bei_allen_V%C3%B6lkern_der_Erde%3B_%281914%29_%2814775147841%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Die_Sitten_der_V%C3%B6lker-_Liebe,_Ehe,_Heirat,_Geburt,_Religion,_Aberglaube,_Lebensgewohnheiten,_Kultureigent%C3%BCmlichkeiten,_Tod_und_Bestattung_bei_allen_V%C3%B6lkern_der_Erde;_(1914)_(14775147841).jpg",
+          "en": "Die Sitten der Völker- Liebe, Ehe, Heirat, Geburt, Religion, Aberglaube, Lebensgewohnheiten, Kultureigentümlichkeiten, Tod und Bestattung bei allen Völkern der Erde; (1914) (14775147841)",
+          "hi": "🇫🇯 Fiji: Die Sitten der Völker- Liebe, Ehe, Heirat, Geburt, Religion, Aberglaube, Lebensgewohnheiten, Kultureigentümlichkeiten, Tod und Bestattung bei allen Völkern der Erde; (1914) (14775147841)",
+          "credit": "Buschan, Georg, 1863-1942, No restrictions",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          2,
+          3
+        ],
+        "h": {
+          "hi": "शिकारी का संकल्प",
+          "en": "The Hunter's Vow"
+        },
+        "q": "Beqa Island Fiji landscape"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "रहस्यमयी वन-देवता",
+          "en": "The Forest Spirit"
+        },
+        "q": "Fiji rainforest stream"
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "योद्धा का स्वाभिमान",
+          "en": "The Warrior's Resolve"
+        },
+        "q": "Fijian warrior traditional dress"
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "अग्नि-विजय का प्रस्ताव",
+          "en": "Mastery Over Flame"
+        },
+        "q": "Fijian firewalkers Beqa"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "अंगारों पर पहली चाल",
+          "en": "First Steps on Embers"
+        },
+        "q": "Beqa firewalking stones",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Die_Sitten_der_V%C3%B6lker-_Liebe%2C_Ehe%2C_Heirat%2C_Geburt%2C_Religion%2C_Aberglaube%2C_Lebensgewohnheiten%2C_Kultureigent%C3%BCmlichkeiten%2C_Tod_und_Bestattung_bei_allen_V%C3%B6lkern_der_Erde%3B_%281914%29_%2814755213096%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Die_Sitten_der_V%C3%B6lker-_Liebe,_Ehe,_Heirat,_Geburt,_Religion,_Aberglaube,_Lebensgewohnheiten,_Kultureigent%C3%BCmlichkeiten,_Tod_und_Bestattung_bei_allen_V%C3%B6lkern_der_Erde;_(1914)_(14755213096).jpg",
+          "en": "Die Sitten der Völker- Liebe, Ehe, Heirat, Geburt, Religion, Aberglaube, Lebensgewohnheiten, Kultureigentümlichkeiten, Tod und Bestattung bei allen Völkern der Erde; (1914) (14755213096)",
+          "hi": "🇫🇯 Fiji: Die Sitten der Völker- Liebe, Ehe, Heirat, Geburt, Religion, Aberglaube, Lebensgewohnheiten, Kultureigentümlichkeiten, Tod und Bestattung bei allen Völkern der Erde; (1914) (14755213096)",
+          "credit": "Buschan, Georg, 1863-1942, No restrictions",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "सवाऊ कबीले का वरदान",
+          "en": "The Sawau Clan's Boon"
+        },
+        "q": "Sawau clan firewalking"
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "पवित्र तैयारी और नियम",
+          "en": "Sacred Preparations"
+        },
+        "q": "Fiji fire pit preparation"
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "आग पर पदचाप",
+          "en": "Walking the Searing Path"
+        },
+        "q": "Fiji firewalkers stepping stones"
+      },
+      {
+        "p": [
+          11,
+          11
+        ],
+        "h": {
+          "hi": "विज्ञान और अजूबा",
+          "en": "The Scientific Enigma"
+        },
+        "q": "volcanic basalt stones fire",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Harrat_%27Uwayrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Harrat_%27Uwayrid.jpg",
+          "en": "Harrat 'Uwayrid",
+          "hi": "🇫🇯 Fiji: Harrat 'Uwayrid",
+          "credit": "NASA Space Shuttle image (http://eol.jsc.nasa.gov/), Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          12,
+          12
+        ],
+        "h": {
+          "hi": "अमर परंपरा",
+          "en": "An Enduring Mystery"
+        },
+        "q": "Fiji traditional cultural ceremony",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/25th_Infantry_Division_Band_Visits_Queen_Elizabeth_Barracks_with_Republic_of_Fiji_Military_Forces_Band_%289791141%29.jpg/960px-25th_Infantry_Division_Band_Visits_Queen_Elizabeth_Barracks_with_Republic_of_Fiji_Military_Forces_Band_%289791141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:25th_Infantry_Division_Band_Visits_Queen_Elizabeth_Barracks_with_Republic_of_Fiji_Military_Forces_Band_(9791141).jpg",
+          "en": "25th Infantry Division Band Visits Queen Elizabeth Barracks with Republic of Fiji Military Forces Band (9791141)",
+          "hi": "🇫🇯 Fiji: 25th Infantry Division Band Visits Queen Elizabeth Barracks with Republic of Fiji Military Forces Band (9791141)",
+          "credit": "U.S. Army photo by Staff Sgt. Oscar Toscano, Public domain",
+          "commons": true
+        }
+      }
+    ],
+    "tiles_n": 13,
+    "en": {
+      "title": "The Gift of the Burning Embers",
+      "teaser": "On Fiji's island of Beqa, an untouched centuries-old mystery endures: barefoot men walking unburned across white-hot stones.",
+      "story": [
+        "Whenever the cerulean swells of the Pacific Ocean break upon the shores of Beqa Island, the salty sea breeze carries with it the rich, pungent scent of burning hardwood. In the distance, the deep, resonant cadence of wooden drums pulses through the air as tongues of flame leap high from a wide pit dug into the earth. The gathering crowd watches in hushed awe, hearts in their throats, knowing that in mere moments bare human feet will tread upon stones heated to a searing, incandescent glow. This is no illusion or sleight of hand, but the living breath of a centuries-old sacred rite.",
+        "Known across Fiji as 'Vilavilairevo'—the act of walking on fire—the ritual begins hours before anyone steps forward. A circular pit is hollowed out of the earth and packed tightly with volcanic basalt and logs of dense timber. The ensuing inferno burns with such ferocity that standing anywhere near its edge is almost unbearable. Only when the timber collapses into powdery grey ash, leaving behind a glowing bed of radiant boulders, is the arena ready for the mystery to unfold.",
+        "Behind this awe-inspiring spectacle lies an ancient legend intertwined with the ancestors of the Sawau clan. Centuries ago, in the mountain village of Navakaisese on Beqa, lived a resolute warrior and hunter named Tui Naivilakita. In those days, the village gathered at nightfall to hear the beloved storyteller, Dredre, spin tales under the stars, with each listener bringing a token of gratitude for the elder's wisdom. Tui Naivilakita had sworn an oath to bring Dredre the most extraordinary gift the village had ever seen.",
+        "Venturing deep into the primordial jungle, he followed the murmur of a marshy stream in search of his quarry: a 'dawa', the prized freshwater eel that lurked beneath sunken boulders. Spotting a submerged, muddy hole beneath the bank, the hunter plunged his bare arm into the murky depths. His fingers brushed against something alive—a creature that twisted and fought fiercely in his grasp.",
+        "Bracing himself, Tui Naivilakita yanked his prize out into the sunlight, only to gasp at what he held. It was no eel at all, but a palm-sized dwarf spirit known in island lore as a 'veli'—an elusive demi-god of the earth and forest. Overcome with terror at being captured, the tiny spirit began to weep and plead desperately for his freedom.",
+        "The veli bargained frantically, promising to make the hunter an invincible warrior in battle and to shower him with unimaginable wealth. But Tui Naivilakita was an honorable man untouched by greed; he politely declined. The spirit offered dominion over the elements and worldly prestige, yet the hunter stood firm, insisting that nothing short of presenting this marvelous creature to his storyteller would fulfill his vow.",
+        "Driven to the edge of despair, the spirit made one final, astonishing proposition. He offered to grant Tui Naivilakita and his descendants total mastery over fire, promising that burning embers would feel as soothing as morning dew beneath their feet. Skeptical of such an impossible claim, the hunter demanded proof on the spot before releasing his prize.",
+        "According to clan lore, the veli immediately scooped a pit into the dirt, heaped it with blazing brushwood to superheat the rocks within, and took the hunter by the hand. Together, they stepped straight into the heart of the roaring fire. To Tui Naivilakita's astonishment, there was no searing pain—only the sensation of strolling barefoot through cool, damp grass. When they stepped out, his skin was unblemished, without a blister or trace of soot.",
+        "True to his word, before disappearing into the shadows of the forest, the veli bestowed the miraculous gift upon Tui Naivilakita and his direct descendants of the Sawau clan forever. He cautioned, however, that the flame-taming power would endure only through absolute spiritual purity and unwavering discipline. From that day on, the arcane knowledge remained guarded within the hearts of this singular Beqa lineage.",
+        "To this day, whenever the ritual is held on Beqa, the participating men withdraw into strict preparation for days beforehand. They isolate themselves from their households, eat ceremonial foods, and enter a state of profound mental serenity. When the fire has consumed all the wood, village elders use long ropes woven from wild vines to pull away the remaining embers, leaving only the white-hot basalt stones exposed in the pit.",
+        "Dressed in traditional skirts woven of dried leaves and fragrant forest garlands, the men of the Sawau clan step forward with calm, steady gazes. In single file, they walk serenely onto stones hot enough to instantly blister and char unconditioned flesh. Without haste or hesitation, they circle the glowing pit, their expressions peaceful, before stepping back out entirely unscathed.",
+        "Physicians and researchers from around the globe have repeatedly inspected the firewalkers' soles both before and after the crossing. They have found no chemical ointments, no protective oils, and no burns. While science points to factors like a deeply calmed nervous system, calloused soles, and the low thermal conductivity of certain porous basalt rocks, no physical explanation fully demystifies the phenomenon.",
+        "Though modern Fiji has leaped into the fast-paced currents of the twenty-first century, the sacred embers of Beqa continue to burn with ancient wonder. The rite remains an enduring testament to a bond between humanity and the elemental world that defies textbook logic—a timeless legacy fueled by faith and sustained across the centuries."
+      ],
+      "why": "This legend serves as the foundation for 'Vilavilairevo' (firewalking), one of Fiji's most famous and captivating cultural traditions. The Sawau clan of Beqa Island are recognized as its sole hereditary guardians, making the ritual an iconic hallmark of Fijian heritage worldwide.",
+      "where": "The tradition is actively practiced on Beqa Island in Fiji, particularly in villages such as Rukua and Dakuibeqa. Members of the Sawau clan also perform the sacred rite during special cultural exhibitions and events on Fiji's main island of Viti Levu.",
+      "truth": "The firewalking ritual and the Sawau clan's ability to walk barefoot across superheated rocks without burning is a thoroughly documented fact witnessed by researchers worldwide. The tale of receiving the gift from the forest spirit 'veli', however, is a foundational myth that the clan honors as the spiritual origin of their unique inheritance.",
+      "info": [
+        [
+          "Capital",
+          "Suva"
+        ],
+        [
+          "Languages",
+          "English, Fijian, Fiji Hindi"
+        ],
+        [
+          "Currency",
+          "Fijian Dollar (FJD)"
+        ],
+        [
+          "Notable Fact",
+          "Fiji is an archipelago of over 300 islands in the South Pacific, where Fiji Hindi is widely spoken due to a significant population of Indian descent."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Firewalking",
+        "url": "https://en.wikipedia.org/wiki/Firewalking",
+        "publisher": "Wikipedia",
+        "note": "Firewalking is the act of walking barefoot over a bed of hot embers or stones."
+      },
+      {
+        "title": "Beqa",
+        "url": "https://en.wikipedia.org/wiki/Beqa",
+        "publisher": "Wikipedia",
+        "note": "Beqa (Fijian pronunciation: [mbeŋɡa], also spelled Mbengga in phonetic English) is an island in Fiji, an outlier to the main island of Viti Levu, 10 kilometres "
+      },
+      {
+        "title": "Fiji",
+        "url": "https://en.wikipedia.org/wiki/Fiji",
+        "publisher": "Wikipedia",
+        "note": "Fiji, officially the Republic of Fiji, is an archipelagic country in the Melanesia region of Oceania, in the South Pacific Ocean.",
+        "hi_url": "https://hi.wikipedia.org/wiki/फ़िजी"
+      }
+    ],
+    "story_version": 2,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%28Fiji_Museum_in_Suva%2C_Fiji%29_-_DPLA_-_9930d1cec43795d6e99dd05009fa88e9.jpg/960px-%28Fiji_Museum_in_Suva%2C_Fiji%29_-_DPLA_-_9930d1cec43795d6e99dd05009fa88e9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:(Fiji_Museum_in_Suva,_Fiji)_-_DPLA_-_9930d1cec43795d6e99dd05009fa88e9.jpg",
+        "en": "Photograph of the interior of the Fiji Museum in Suva, Fiji.1 photograph : positive, col. ; 35 mm.",
+        "hi": "🇫🇯 Fiji: (Fiji Museum in Suva, Fiji) - DPLA - 9930d1cec43795d6e99dd05009fa88e9",
+        "credit": "Carlquist, Sherwin John, 1930-2021, CC BY 4.0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%28Entrance_to_Government_House_in_Suva%2C_Fiji.%29_-_DPLA_-_5e4a178a266444fdc9b3a620b2387b1a.jpg/960px-%28Entrance_to_Government_House_in_Suva%2C_Fiji.%29_-_DPLA_-_5e4a178a266444fdc9b3a620b2387b1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:(Entrance_to_Government_House_in_Suva,_Fiji.)_-_DPLA_-_5e4a178a266444fdc9b3a620b2387b1a.jpg",
+        "en": "(Entrance to Government House in Suva, Fiji.) - DPLA - 5e4a178a266444fdc9b3a620b2387b1a",
+        "hi": "🇫🇯 Fiji: (Entrance to Government House in Suva, Fiji.) - DPLA - 5e4a178a266444fdc9b3a620b2387b1a",
+        "credit": "Carlquist, Sherwin John, 1930-2021, CC BY 4.0",
+        "commons": true
+      }
+    ]
   }
 ]
