@@ -18005,7 +18005,15 @@
           "hi": "दीवारों पर जीवित कला",
           "en": "Art on the Walls"
         },
-        "q": "Lascaux cave painting animals"
+        "q": "Lascaux cave painting animals",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+          "en": "Aurochs, horses and deer painted on a cave",
+          "hi": "🇫🇷 France: Lascaux painting",
+          "credit": "EU, Public domain",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18122,6 +18130,279 @@
         "publisher": "Wikipedia",
         "note": "France, officially the French Republic, is a country primarily located in Western Europe.",
         "hi_url": "https://hi.wikipedia.org/wiki/फ़्रान्स"
+      }
+    ],
+    "story_version": 2
+  },
+  {
+    "day": 62,
+    "date": "2026-12-30",
+    "country": "Gabon",
+    "flag": "🇬🇦",
+    "kind": "discovery",
+    "title": "ओक्लो का गहरा राज: जब प्रकृति ने बनाया अपना परमाणु रिएक्टर",
+    "teaser": "मध्य अफ्रीका के हरे-भरे जंगलों के नीचे दबा था एक ऐसा रहस्य, जिसने दुनिया भर के वैज्ञानिकों को हैरान कर दिया।",
+    "story": [
+      "ओगवे नदी के शांत बहाव के किनारे, गबोन के घने वर्षावनों में सुबह की धुंध छाई हुई थी। हवा में भीगी हुई मिट्टी और जंगली पत्तों की सोंधी महक घुल रही थी। क्या आपने कभी सोचा है कि जिस परमाणु ऊर्जा को इंसान अपनी सबसे बड़ी तकनीकी उपलब्धि मानता है, उसे कुदरत करोड़ों साल पहले ही रच चुकी थी? यह किस्सा किसी इंसान की प्रयोगशाला का नहीं, बल्कि हमारी इस धरती के सीने में छिपे एक हैरतअंगेज सच का है।",
+      "गबोन का ओउउ-ओगोवे प्रांत अपनी प्राकृतिक सुंदरता और जमीन के नीचे दबी बेशकीमती संपदा के लिए मशहूर है। बात साल 1972 की है, जब ओक्लो नाम के इलाके में यूरेनियम की खदानों से खुदाई का काम ज़ोरों पर था। मजदूर चट्टानों को तोड़कर लाल मिट्टी और पत्थरों को गाड़ियों में लाद रहे थे। किसी को अंदाजा भी नहीं था कि ये आम पत्थर पूरी दुनिया के विज्ञान को चुनौती देने वाले हैं।",
+      "फ्रांस की एक प्रयोगशाला में जब गबोन से आए यूरेनियम के नमूनों की जांच की जा रही थी, तो वैज्ञानिकों के होश उड़ गए। एक फ्रांसीसी वैज्ञानिक ने देखा कि इस यूरेनियम में 'यूरेनियम-235' की मात्रा सामान्य से कम थी। पूरी दुनिया में, चाहे पृथ्वी की कोई भी चट्टान हो या चांद से लाए गए पत्थर, यूरेनियम-235 का अनुपात हमेशा ठीक 0.720 प्रतिशत ही होता है। लेकिन ओक्लो के इस नमूने में यह मात्रा घटकर 0.717 प्रतिशत रह गई थी।",
+      "यह अंतर देखने में भले ही बहुत छोटा लगे, लेकिन वैज्ञानिकों के लिए यह किसी भूचाल से कम नहीं था। शुरुआत में लगा कि शायद किसी ने परमाणु ईंधन चुरा लिया है या मापने वाले उपकरणों में कोई गड़बड़ी आ गई है। फ्रांसीसी परमाणु ऊर्जा आयोग में हड़कंप मच गया और तुरंत जांच बैठाई गई। विशेषज्ञों का एक दल सच्चाई का पता लगाने के लिए गबोन के उन सुदूर जंगलों की ओर रवाना हुआ।",
+      "जब वैज्ञानिकों ने ओक्लो की खदान में जाकर जगह-जगह से नमूने लिए, तो रहस्य और गहरा गया। खदान के कुछ हिस्सों में यूरेनियम-235 की मात्रा घटकर 0.44 प्रतिशत तक पहुंच चुकी थी। इसका सीधा सा मतलब था कि इस यूरेनियम का इस्तेमाल पहले ही विखंडन यानी न्यूक्लियर फिजन की प्रक्रिया में हो चुका था। लेकिन सवाल यह था कि करोड़ों साल पहले यहाँ यह काम किसने किया?",
+      "महीनों के अध्ययन और गहन जांच के बाद जो सच सामने आया, उसने दुनिया भर के भौतिक विज्ञानियों को स्तब्ध कर दिया। करीब दो अरब साल पहले, जब धरती पर इंसान का नामो-निशान तक नहीं था, ओक्लो की इन चट्टानों के भीतर एक प्राकृतिक परमाणु रिएक्टर खुद-ब-खुद चालू हो गया था। यह प्रकृति का बनाया दुनिया का पहला और एकमात्र ज्ञात परमाणु रिएक्टर था।",
+      "सोचिए, जिस परमाणु भट्टी को बनाने के लिए इंसान को जटिल तकनीक और अरबों रुपयों की जरूरत पड़ती है, उसे कुदरत ने बेहद सादगी से तैयार कर दिया था। उस दौर में जलभराव के कारण मीठा पानी यूरेनियम की चट्टानों में जमा हो गया था। इस पानी ने न्यूट्रॉन की गति को धीमा करने वाले 'मॉडरेटर' का काम किया, जिससे परमाणु श्रृंखला प्रतिक्रिया अपने आप शुरू हो गई।",
+      "यह कोई धमाका या तबाही नहीं थी, बल्कि बहुत ही नियंत्रित तरीके से धीरे-धीरे चलने वाली प्रक्रिया थी। जब रिएक्टर गर्म होता, तो पानी भाप बनकर उड़ जाता और प्रतिक्रिया रुक जाती थी। फिर जैसे ही चट्टानें ठंडी होतीं और पानी वापस जमा होता, रिएक्टर फिर से चालू हो जाता था। कुदरत की इस खुद ब खुद काम करने वाली सुरक्षा प्रणाली के आगे इंसानी इंजीनियर भी नतमस्तक हो गए।",
+      "वैज्ञानिकों के अनुसार, यह प्राकृतिक परमाणु भट्टी लगभग दो लाख सालों तक धीरे-धीरे जलती रही। इस दौरान इससे बड़ी मात्रा में ऊर्जा निकली और फिर धीरे-धीरे यूरेनियम खत्म होने पर यह अपने आप शांत हो गई। सबसे हैरानी की बात यह थी कि इस प्राकृतिक प्रक्रिया से बना जहरीला कचरा दो अरब सालों तक उसी जगह बिना किसी नुकसान के सुरक्षित दबा रहा।",
+      "आज जब हम गबोन के उन शांत और घने जंगलों को देखते हैं, तो एक असीम आश्चर्य से भर जाते हैं। पैरों तले दबी यह वही धरती है जिसने इंसान के जन्म से भी अरबों साल पहले ब्रह्मांड के सबसे जटिल नियमों को खुद में ढाल लिया था। गबोन का यह ओक्लो इलाका हमें याद दिलाता है कि इंसान चाहे कितना भी ज्ञानी क्यों न हो जाए, कुदरत के पास हमेशा उससे बड़ा राज छिपा होता है।"
+    ],
+    "why": "ओक्लो की घटना पूरी दुनिया में इसलिए प्रसिद्ध है क्योंकि यह पृथ्वी पर प्राकृतिक रूप से बने परमाणु रिएक्टर का एकमात्र प्रमाणित उदाहरण है। इसने वैज्ञानिकों को दिखाया कि प्रकृति मानव निर्मित तकनीकों से अरबों साल पहले ही जटिल परमाणु प्रक्रियाएं चला चुकी थी। इसके अध्ययन से आज के परमाणु कचरे को सुरक्षित रूप से संभालने के नए रास्ते मिले हैं।",
+    "where": "यह ऐतिहासिक स्थान गबोन के दक्षिण-पूर्वी हिस्से में स्थित ओउउ-ओगोवे (Haut-Ogooué) प्रांत के ओक्लो शहर के पास है। हालाँकि अब खदान बंद हो चुकी है, लेकिन यहाँ से लिए गए चट्टानों के ऐतिहासिक नमूने पेरिस और दुनिया की अन्य प्रमुख scientific संस्थाओं के संग्रहालयों में देखे जा सकते हैं।",
+    "truth": "ओक्लो में दो अरब साल पहले प्राकृतिक परमाणु विखंडन (fission) हुआ था, यह पूरी तरह से वैज्ञानिक रूप से साबित तथ्य है। यूरेनियम-235 की कमी और वहां मिले प्लूटोनियम तथा अन्य अवशेषों से इसकी पुष्टि फ्रांस के वैज्ञानिकों ने 1972 में की थी। इसमें किसी पौराणिक कथा या एलियंस का कोई हाथ नहीं था, बल्कि यह पूरी तरह भौतिकी और रसायन विज्ञान के प्राकृतिक संयोग का परिणाम था।",
+    "info": [
+      [
+        "राजधानी",
+        "लिब्रेविले (Libreville)"
+      ],
+      [
+        "भाषा",
+        "फ़्रेंच (आधिकारिक)"
+      ],
+      [
+        "मुद्रा",
+        "मध्य अफ़्रीकी CFA फ़्रैंक (XAF)"
+      ],
+      [
+        "खास बात",
+        "गबोन का लगभग 85% क्षेत्रफल घने उष्णकटिबंधीय वर्षावनों से ढका हुआ है।"
+      ]
+    ],
+    "image_queries": [
+      "Oklo Gabon uranium mine natural nuclear reactor",
+      "Haut Ogooue Gabon rainforest landscape"
+    ],
+    "source_queries": [
+      "Natural nuclear fission reactor",
+      "Oklo Mine",
+      "Francis Perrin Oklo discovery"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/988Abucay_Dinalupihan%2C_Bataan_Roads_Landmarks_39.jpg/960px-988Abucay_Dinalupihan%2C_Bataan_Roads_Landmarks_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:988Abucay_Dinalupihan,_Bataan_Roads_Landmarks_39.jpg",
+        "en": "988Abucay Dinalupihan, Bataan Roads Landmarks 39",
+        "hi": "🇬🇦 Gabon: 988Abucay Dinalupihan, Bataan Roads Landmarks 39",
+        "credit": "Judgefloro, CC0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/988Abucay_Dinalupihan%2C_Bataan_Roads_Landmarks_38.jpg/960px-988Abucay_Dinalupihan%2C_Bataan_Roads_Landmarks_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:988Abucay_Dinalupihan,_Bataan_Roads_Landmarks_38.jpg",
+        "en": "988Abucay Dinalupihan, Bataan Roads Landmarks 38",
+        "hi": "🇬🇦 Gabon: 988Abucay Dinalupihan, Bataan Roads Landmarks 38",
+        "credit": "Judgefloro, CC0",
+        "commons": true
+      }
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          0
+        ],
+        "h": {
+          "hi": "ओगवे के रहस्यमय जंगल",
+          "en": "Mists of the Ogooué"
+        },
+        "q": "Ogooue River Gabon rainforest",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gabon_Rainforest_%2846313368891%29.jpg/960px-Gabon_Rainforest_%2846313368891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Gabon_Rainforest_(46313368891).jpg",
+          "en": "Gabon Rainforest (46313368891)",
+          "hi": "🇬🇦 Gabon: Gabon Rainforest (46313368891)",
+          "credit": "David Stanley from Nanaimo, Canada, CC BY 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          1,
+          1
+        ],
+        "h": {
+          "hi": "ओक्लो की यूरेनियम खदानें",
+          "en": "Uranium Mines of Oklo"
+        },
+        "q": "Oklo mine Gabon uranium"
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "चौंकाने वाली प्रयोगशाला जांच",
+          "en": "Anomalies in the Lab"
+        },
+        "q": "uranium ore mineral sample",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Pitchblende371.JPG/960px-Pitchblende371.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Pitchblende371.JPG",
+          "en": "Uranium ore from the deposit Niederschlema-Alberoda (pitchblende (black) in dolomite (red)).",
+          "hi": "🇬🇦 Gabon: Pitchblende371",
+          "credit": "Geomartin (talk), Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "फ्रांसीसी वैज्ञानिकों की जांच",
+          "en": "The Scientific Inquiry"
+        },
+        "q": "mass spectrometer laboratory"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "गहराता परमाणु रहस्य",
+          "en": "The Deepening Mystery"
+        },
+        "q": "uraninite ore mineral"
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "धरती का पहला रिएक्टर",
+          "en": "Earth's Primordial Reactor"
+        },
+        "q": "Oklo natural nuclear reactor",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mnohon%C3%A1sobn%C3%A9_bari%C3%A9ry.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Mnohon%C3%A1sobn%C3%A9_bari%C3%A9ry.png",
+          "en": "Mnohonásobné bariéry",
+          "hi": "🇬🇦 Gabon: Mnohonásobné bariéry",
+          "credit": "Routnmil, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "कुदरती तकनीक का कमाल",
+          "en": "Nature's Natural Moderator"
+        },
+        "q": "sandstone uranium deposit"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "प्रकृति की सुरक्षा प्रणाली",
+          "en": "The Geysering Safeguard"
+        },
+        "q": "groundwater steam rock formation",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Beehive_Geyser_eruption_%2810-36-10-41_AM%2C_15_August_2015%29.jpg/960px-Beehive_Geyser_eruption_%2810-36-10-41_AM%2C_15_August_2015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Beehive_Geyser_eruption_(10-36-10-41_AM,_15_August_2015).jpg",
+          "en": "Beehive Geyser eruption (10-36-10-41 AM, 15 August 2015)",
+          "hi": "🇬🇦 Gabon: Beehive Geyser eruption (10-36-10-41 AM, 15 August 2015)",
+          "credit": "James St. John, CC BY 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "लाखों साल का मौन सफर",
+          "en": "Two Billion Years Entombment"
+        },
+        "q": "geological stratum core sample"
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "कुदरत का महान सबक",
+          "en": "Nature's Timeless Lesson"
+        },
+        "q": "Gabon tropical forest canopy"
+      }
+    ],
+    "tiles_n": 10,
+    "en": {
+      "title": "The Deep Secret of Oklo: When Nature Built Its Own Nuclear Reactor",
+      "teaser": "Buried beneath the lush rainforests of Central Africa lay a secret that would stun the global scientific community.",
+      "story": [
+        "Along the tranquil currents of the Ogooué River, morning mist drifted through the dense rainforests of Gabon, carrying the earthy fragrance of wet soil and wild leaves. We often celebrate nuclear energy as one of humanity's crowning technological achievements, but could nature have mastered it billions of years before our arrival? This is not the story of a sterile laboratory or human ingenuity, but of a breathtaking truth hidden deep within the chest of our ancient Earth.",
+        "Gabon's Haut-Ogooué province has long been celebrated for its raw natural splendour and the priceless minerals veiled beneath its soil. In 1972, activity reached a fever pitch at the open-pit uranium mines of a remote settlement called Oklo. Miners hewed away at rugged bedrock, hauling carts laden with red clay and craggy stones out into the tropical sun. None among them could have guessed that these mundane rocks were about to shake the foundations of modern science.",
+        "Thousands of miles away in a French laboratory, scientists analyzing uranium ore shipped from Gabon were stopped in their tracks. A French analyst noticed an inexplicable anomaly: the concentration of Uranium-235 was lower than expected. Across the known universe—whether in Earth's oldest crust or in rocks brought back from the Moon—the proportion of fissile Uranium-235 is constant at precisely 0.720 percent. Yet in these samples from Oklo, the figure had dropped to 0.717 percent.",
+        "While a discrepancy of a few thousandths of a percent might sound trivial, to nuclear physicists it was an earthquake. Initial fears turned to suspicions of theft: had enriched uranium been siphoned away, or were delicate measuring instruments failing? Alarm rippled through the French Alternative Energies and Atomic Energy Commission (CEA), prompting an immediate high-level inquiry. A specialized team of scientists was dispatched directly into the equatorial forests of Gabon to uncover the truth.",
+        "When researchers reached Oklo and surveyed various corners of the ore deposit, the puzzle only deepened. In certain pockets of the sandstone vein, Uranium-235 concentrations plummeted to an astonishing 0.44 percent. In nuclear physics, there is only one plausible explanation for such depletion: the uranium had already undergone sustained nuclear fission. But how could nuclear fuel have been 'burned' hundreds of millions of years before humans even walked the Earth?",
+        "After months of forensic field analyses and isotopic testing, the truth was revealed—and it left physicists around the world speechless. Roughly two billion years ago, in an era when the only life on Earth was primitive single-celled microbes, a natural nuclear fission reactor had ignited spontaneously deep within Oklo's rock strata. Nature had conceived and operated the world's first and only known natural nuclear reactor.",
+        "Consider the paradox: modern nuclear reactors require billions of dollars, exotic alloys, and formidable engineering, yet nature had assembled one with effortless simplicity. In the ancient Paleoproterozoic era, groundwater had seeped into thick veins of uranium ore deposited in porous sandstone. This pure water acted as a neutron moderator, slowing down emitted neutrons just enough to trigger and sustain a self-perpetuating nuclear chain reaction.",
+        "There was no cataclysmic blast, no apocalyptic meltdown; instead, the reactor hummed with exquisite equilibrium. As the subterranean reaction heated up, the groundwater boiled away into steam, stripping away the moderator and halting the fission reaction. As the surrounding rock cooled down, groundwater percolated back in, gently reigniting the cycle. Human nuclear engineers could only marvel in awe at a failsafe self-regulating mechanism perfected by nature two billion years prior.",
+        "Scientists estimate that this primordial reactor cycled on and off for several hundred thousand years. Over its colossal lifespan, it steadily released enormous amounts of thermal energy before finally falling silent once the fissile uranium was spent. Perhaps most astonishing of all, the deadly radioactive fission byproducts, including plutonium and rare isotopes, remained securely bound and immobilized within the rock matrix for two billion years without ever contaminating the wider ecosystem.",
+        "Today, looking out across the quiet, emerald canopy of Gabon, one cannot help but feel a profound sense of humility. Beneath these roots and rust-colored paths lies an ancient earth that harnessed the universe's most complex physical laws long before our ancestors drew their first breath. Oklo stands as a timeless reminder that no matter how brilliant humanity's discoveries become, nature has always been there first."
+      ],
+      "why": "Oklo is world-famous as the only verified site on Earth where natural nuclear fission reactors spontaneously formed and operated. It proved to scientists that nature ran controlled nuclear chain reactions billions of years before human technology was invented, and its study provides invaluable real-world models for storing modern nuclear waste safely over geological epochs.",
+      "where": "This landmark site is situated near the town of Oklo in the Haut-Ogooué province of southeastern Gabon. While the mine itself is now depleted and closed, rare rock core samples extracted from the reactor zones are preserved and studied in prestigious research museums and atomic energy institutions in Paris and worldwide.",
+      "truth": "Natural nuclear fission taking place in Oklo two billion years ago is an established scientific fact. First identified and verified by French scientists in 1972 through isotopic anomalies of Uranium-235 and decay products of plutonium and neodymium, the phenomenon involved no myths or extraterrestrial intervention—it was entirely the result of an extraordinary, natural alignment of geology, chemistry, and nuclear physics.",
+      "info": [
+        [
+          "Capital",
+          "Libreville"
+        ],
+        [
+          "Language",
+          "French (official)"
+        ],
+        [
+          "Currency",
+          "Central African CFA franc (XAF)"
+        ],
+        [
+          "Notable Feature",
+          "Roughly 85% of Gabon's land area is blanketed by dense tropical rainforests."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Natural nuclear fission reactor",
+        "url": "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor",
+        "publisher": "Wikipedia",
+        "note": "A natural nuclear fission reactor is a uranium deposit where self-sustaining nuclear chain reactions occur through natural geological processes rather than huma"
+      },
+      {
+        "title": "Uranium",
+        "url": "https://en.wikipedia.org/wiki/Uranium",
+        "publisher": "Wikipedia",
+        "note": "Uranium is a chemical element; it has symbol U and atomic number 92.",
+        "hi_url": "https://hi.wikipedia.org/wiki/यूरेनियम"
+      },
+      {
+        "title": "Peter Thiel",
+        "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
+        "publisher": "Wikipedia",
+        "note": "Peter Andreas Thiel ( ; born 11 October 1967) is a German and American entrepreneur, venture capitalist, and political activist."
       }
     ],
     "story_version": 2
