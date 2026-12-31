@@ -18046,7 +18046,15 @@
           "hi": "हिमयुग का करिश्मा",
           "en": "Ice Age Wonders"
         },
-        "q": "Lascaux prehistoric horse painting"
+        "q": "Lascaux prehistoric horse painting",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lascaux_026.jpg/960px-Lascaux_026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Lascaux_026.jpg",
+          "en": "Intérieur de la grotte de Lascaux. Peinture rupestre préhistorique",
+          "hi": "🇫🇷 France: Lascaux 026",
+          "credit": "JoJan, CC BY 4.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18272,7 +18280,15 @@
           "hi": "गहराता परमाणु रहस्य",
           "en": "The Deepening Mystery"
         },
-        "q": "uraninite ore mineral"
+        "q": "uraninite ore mineral",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Uranium_%28Element_-_92%29_5.jpg/960px-Uranium_%28Element_-_92%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Uranium_(Element_-_92)_5.jpg",
+          "en": "Uranium (Element - 92) 5",
+          "hi": "🇬🇦 Gabon: Uranium (Element - 92) 5",
+          "credit": "James St. John, CC BY 2.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18302,7 +18318,15 @@
           "hi": "कुदरती तकनीक का कमाल",
           "en": "Nature's Natural Moderator"
         },
-        "q": "sandstone uranium deposit"
+        "q": "sandstone uranium deposit",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Uranium_roll_front_hosted_in_Dakota_Sandstone_near_Denver%2C_Colorado.jpg/960px-Uranium_roll_front_hosted_in_Dakota_Sandstone_near_Denver%2C_Colorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Uranium_roll_front_hosted_in_Dakota_Sandstone_near_Denver,_Colorado.jpg",
+          "en": "Uranium roll front hosted in Dakota Sandstone near Denver, Colorado",
+          "hi": "🇬🇦 Gabon: Uranium roll front hosted in Dakota Sandstone near Denver, Colorado",
+          "credit": "James St. John, CC BY 2.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18403,6 +18427,274 @@
         "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
         "publisher": "Wikipedia",
         "note": "Peter Andreas Thiel ( ; born 11 October 1967) is a German and American entrepreneur, venture capitalist, and political activist."
+      }
+    ],
+    "story_version": 2
+  },
+  {
+    "day": 63,
+    "date": "2026-12-31",
+    "country": "Gambia",
+    "flag": "🇬🇲",
+    "kind": "culture",
+    "title": "21 तारों की मधुर गूँज: गांबिया के ‘जाली’ और कोरा की कहानी",
+    "teaser": "गांबिया नदी के किनारे शाम ढलते ही 21 तारों वाले साज़ की धुन गूँजती है, जो सदियों पुराना इतिहास सुनाती है।",
+    "story": [
+      "शाम का वक्त है और गांबिया नदी की शांत लहरों पर सूरज की लालिमा तैर रही है। दूर एक विशाल बोआबाब पेड़ की छांव में बैठा एक बुजुर्ग संगीतकार अपने हाथों में कद्दू से बना एक अनोखा साज़ थामे हुए है। उसके उंगलियों के छूते ही 21 तारों से एक ऐसी धुन निकलती है, जो सीधे दिल में उतर जाती है। क्या आपने कभी किसी ऐसे संगीत के बारे में सुना है, जो सिर्फ मनोरंजन नहीं बल्कि पूरे समाज का जीवित इतिहास हुआ करता था?",
+      "यह गांबिया है, पश्चिमी अफ्रीका का वह खूबसूरत देश जो पूरी तरह गांबिया नदी के दोनों तरफ बसा हुआ है। यहाँ की गर्म हवाओं में आज भी मन्डिंका और वोलोफ समुदाय के पूर्वजों की कहानियाँ तैरती हैं। इस ज़मीन पर सदियों से एक अनोखी परंपरा चली आ रही है, जिसे 'जाली' या 'ग्रियट' की परंपरा कहा जाता है। जाली केवल गायक या वादक नहीं होते, वे गाँव के इतिहासकार, सलाहकार और पुरानी यादों के रखवाले होते हैं।",
+      "जाली परंपरा का सबसे पवित्र और खास साज़ है 'कोरा'। कल्पना कीजिए, एक बड़े से सूखे कद्दू को आधा काटकर उस पर गाय की सूखी चमड़ी मढ़ी जाती है और उसमें एक लंबी लकड़ी की छड़ लगाई जाती है। इस पर मछली पकड़ने वाले धागों या तांत से बने 21 तार चढ़ाए जाते हैं। यह साज़ देखने में जितना साधारण लगता है, इसकी आवाज़ उतनी ही दिव्य और वीणा जैसी मधुर होती है।",
+      "कोरा की उत्पत्ति को लेकर गांबिया में कई पुरानी लोककथाएँ प्रचलित हैं। स्थानीय लोग कहते हैं कि सदियों पहले यह साज़ इंसानों का नहीं, बल्कि जंगलों में रहने वाली अदृश्य आत्माओं या परियों का हुआ करता था। माना जाता है कि गांसम्बा नाम के एक महान ग्रियट ने कान्साला इलाके में एक गुफा के पास इस साज़ की धुन सुनी थी। उसने अपनी सूझबूझ और संगीत के प्रेम से उन आत्माओं को खुश किया और यह अनोखा साज़ इंसानों की दुनिया में ले आया।",
+      "हालाँकि लोककथाएँ परियों की बात करती हैं, लेकिन इतिहासकार बताते हैं कि कोरा का विकास 18वीं या 19वीं सदी में काबू साम्राज्य के दौरान हुआ था। यह वह समय था जब गांबिया और आसपास के इलाकों में राजाओं की वंशावली और युद्धों का इतिहास लिखा नहीं, बल्कि जुबानी याद रखा जाता था। जाली परिवार अपनी पीढ़ियों को यह हुनर बचपन से ही सिखाते आ रहे हैं। इस परंपरा में हर जाली परिवार का अपना एक विशेष इतिहास और राग होता है।",
+      "पुराने ज़माने में जब दो कबीलों या राजाओं के बीच झगड़ा होता था, तब कोई जाली ही बीच में आकर शांति की बात करता था। जाली दोनों पक्षों के पूर्वजों की महानता और आपसी समझौतों के गीत गाकर युद्ध रोक देते थे। उनकी आवाज़ में इतना सम्मान और जादू होता था कि बड़े-बड़े राजा भी उनके सामने अपने हथियार रख देते थे। इस तरह कोरा और जाली केवल कला नहीं, बल्कि समाज में शांति बनाए रखने का बड़ा माध्यम थे।",
+      "जाली बनना कोई आसान काम नहीं है और न ही यह सिर्फ शौक से सीखा जा सकता है। आमतौर पर यह हुनर पिता से बेटे या परिवार के बड़े सदस्यों से बच्चों को पीढ़ी-दर-पीढ़ी मिलता है। बच्चे को बहुत छोटी उम्र से ही सैकड़ों साल पुरानी कहानियाँ, राजाओं के नाम और कोरा बजाने की कठिन तकनीकें याद करवाई जाती हैं। कई सालों के कड़े अभ्यास और तपस्या के बाद ही किसी को सच्चा 'जाली' माना जाता है।",
+      "जब कोई जाली किसी उत्सव में गाने बैठता है, तो उसका पहनावा भी देखने लायक होता है। वे रंग-बिरंगे पारंपरिक ढीले-ढाले वस्त्र पहनते हैं, जिन्हें 'बुबू' कहा जाता है। उनके पास बैठकर गाँव के बुजुर्ग और बच्चे ध्यान से कहानियाँ सुनते हैं। कोरा के 21 तारों में से 11 तार बाएँ हाथ से और 10 तार दाएँ हाथ से बजाए जाते हैं, जो अतीत और वर्तमान के संतुलन को दर्शाते हैं।",
+      "समय बदलने के साथ गांबिया में आधुनिक संगीत आया, जिससे पुरानी मौखिक परंपराओं पर थोड़ा असर ज़रूर पड़ा। लेकिन जाली परंपरा लुप्त नहीं हुई, बल्कि उसने खुद को ज़माने के साथ ढाला। आज के दौर में कोरा केवल गांबिया के गाँवों तक सीमित नहीं है, बल्कि दुनिया के बड़े-बड़े कॉन्सर्ट हॉल में भी गूँज रहा है। टोमानी दियाबाते जैसे महान कलाकारों ने कोरा को अंतरराष्ट्रीय मंच पर नई पहचान दिलाई है।",
+      "आज भी गांबिया में जब कोई नया बच्चा पैदा होता है, शादी होती है या कोई बड़ा समारोह होता है, तो जाली को ज़रूर बुलाया जाता है। उनके बिना कोई भी शुभ काम अधूरा माना जाता है। यूनेस्को ने भी पश्चिमी अफ्रीका की इस ग्रियट परंपरा को मानवता की अमूर्त सांस्कृतिक विरासत के रूप में मान्यता दी है। यह साज़ आज भी गांबिया नदी के बहाव की तरह लगातार बहता चला आ रहा है।",
+      "गांबिया की यह कहानी हमें सिखाती है कि इतिहास केवल किताबों के पन्नों में नहीं, बल्कि संगीत के सुरों में भी ज़िंदा रह सकता है। कभी फुर्सत मिले तो कोरा की धुन ज़रूर सुनिएगा, आपको उसमें गांबिया नदी की सरसराहट और प्राचीन राजाओं की दास्तान सुनाई देगी। सच ही तो है, जब तक सुर ज़िंदा हैं, तब तक पूर्वजों की यादें कभी धुँधली नहीं हो सकतीं।"
+    ],
+    "why": "कोरा और जाली की परंपरा गांबिया की सांस्कृतिक पहचान का सबसे अहम हिस्सा है क्योंकि इसने बिना लिखे सदियों के इतिहास को सुरक्षित रखा। यह संगीत, इतिहास और सामाजिक भाईचारे का एक अद्भुत संगम है, जिसने पश्चिमी अफ्रीका की संस्कृति को दुनिया भर में सम्मान दिलाया।",
+    "where": "आज गांबिया के बंजुल और ब्रिकामा जैसे शहरों में जाली परिवारों के संगीत स्कूल और कार्यशालाएँ देखी जा सकती हैं। इसके अलावा गांबिया नदी के किनारे आयोजित होने वाले सांस्कृतिक उत्सवों और विश्व संगीत के मंचों पर कोरा की मधुर धुन आज भी सुनी जा सकती है।",
+    "truth": "कोरा की उत्पत्ति के बारे में जंगलों की आत्माओं या परियों वाली कहानी एक बेहद लोकप्रिय लोककथा है। जबकि प्रमाणित इतिहास बताता है कि 18वीं-19वीं सदी में काबू साम्राज्य के समय इस साज़ का विकास हुआ और जाली परिवारों ने इसे मौखिक परंपरा के ज़रिए बचाकर रखा।",
+    "info": [
+      [
+        "राजधानी",
+        "बंजुल (Banjul)"
+      ],
+      [
+        "भाषा",
+        "अंग्रेज़ी (आधिकारिक), मन्डिंका, वोलोफ"
+      ],
+      [
+        "मुद्रा",
+        "दलासी (Dalasi)"
+      ],
+      [
+        "खास बात",
+        "गांबिया मुख्य भूमि अफ्रीका का सबसे छोटा देश है, जो पूरी तरह गांबिया नदी के दोनों किनारों पर बसा है।"
+      ]
+    ],
+    "image_queries": [
+      "Kora musical instrument Gambia Griot",
+      "Griot playing Kora West Africa Gambia river"
+    ],
+    "source_queries": [
+      "Kora instrument West Africa Gambia history",
+      "Griot tradition Gambia Mandinka Jali",
+      "Kaabu Empire Kora origin"
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          0
+        ],
+        "h": {
+          "hi": "शाम की धुन",
+          "en": "Melodies at Dusk"
+        },
+        "q": "Gambia River sunset baobab"
+      },
+      {
+        "p": [
+          1,
+          1
+        ],
+        "h": {
+          "hi": "जाली परंपरा",
+          "en": "The Jali Tradition"
+        },
+        "q": "Gambian griot musician",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Exposition_of_Museu_Oscar_Niemeyer._%C3%81sia%2C_a_Terra%2C_os_Homens%2C_os_Deuses_05.jpg/960px-Exposition_of_Museu_Oscar_Niemeyer._%C3%81sia%2C_a_Terra%2C_os_Homens%2C_os_Deuses_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Exposition_of_Museu_Oscar_Niemeyer._%C3%81sia,_a_Terra,_os_Homens,_os_Deuses_05.jpg",
+          "en": "Exposition of Museu Oscar Niemeyer. Ásia, a Terra, os Homens, os Deuses 05",
+          "hi": "🇬🇲 Gambia: Exposition of Museu Oscar Niemeyer. Ásia, a Terra, os Homens, os Deuses 05",
+          "credit": "Wilfredo Rodríguez (Wilfredor), Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "कोरा का निर्माण",
+          "en": "Anatomy of the Kora"
+        },
+        "q": "Kora musical instrument",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/La_kora%2C_instrument_rituel_et_m%C3%A9moire_vivante_09.jpg/960px-La_kora%2C_instrument_rituel_et_m%C3%A9moire_vivante_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:La_kora,_instrument_rituel_et_m%C3%A9moire_vivante_09.jpg",
+          "en": "This is an image with the theme \"Rites and Rituals\" from:",
+          "hi": "🇬🇲 Gambia: La kora, instrument rituel et mémoire vivante 09",
+          "credit": "4MAPS, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "परियों की कथा",
+          "en": "Legend of the Spirits"
+        },
+        "q": "Kansala West Africa landscape"
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "काबू साम्राज्य की विरासत",
+          "en": "Legacy of Kaabu Empire"
+        },
+        "q": "West Africa Mandinka musicians"
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "शांति के दूत",
+          "en": "Emissaries of Peace"
+        },
+        "q": "Griot storytelling West Africa",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Joueur_de_kora_%C3%A0_Toubab_Dialaw.jpg/960px-Joueur_de_kora_%C3%A0_Toubab_Dialaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Joueur_de_kora_%C3%A0_Toubab_Dialaw.jpg",
+          "en": "This is an image with the theme \"Rites and Rituals\" from:",
+          "hi": "🇬🇲 Gambia: Joueur de kora à Toubab Dialaw",
+          "credit": "M.GADJ!, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "साधना और सीख",
+          "en": "Discipline and Lineage"
+        },
+        "q": "Young kora player Gambia"
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "बुबू और तार",
+          "en": "Boubou and Strings"
+        },
+        "q": "Kora player traditional boubou"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "आधुनिक मंच पर",
+          "en": "On the Global Stage"
+        },
+        "q": "Toumani Diabate kora performance"
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "जीवित सांस्कृतिक धरोहर",
+          "en": "Living Cultural Heritage"
+        },
+        "q": "Gambian celebration music griot"
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "सुरों में अमर इतिहास",
+          "en": "History Kept in Harmony"
+        },
+        "q": "Gambia River landscape",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/RiparianForestGambia.jpg/960px-RiparianForestGambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:RiparianForestGambia.jpg",
+          "en": "Tropical riparian forest on the banks of Gambia River near MacCarthy Island",
+          "hi": "🇬🇲 Gambia: RiparianForestGambia",
+          "credit": "Radosław Botev, Attribution",
+          "commons": true
+        }
+      }
+    ],
+    "tiles_n": 11,
+    "en": {
+      "title": "The Melodious Resonance of 21 Strings: The Story of Gambia's Jali and the Kora",
+      "teaser": "As dusk falls over the banks of the Gambia River, the 21-stringed instrument sings, carrying centuries of oral history in its sweet, timeless melody.",
+      "story": [
+        "Evening settles across the Gambia River, casting a crimson glow over its tranquil ripples. In the sprawling shade of a distant baobab tree, an elderly musician sits cradling a curious instrument carved from a dried calabash. As his fingers brush against its twenty-one strings, a melody spills forth—so sweet and poignant it strikes straight at the soul. Have you ever heard of music that was never merely for entertainment, but served as the living, breathing chronicle of an entire civilization?",
+        "This is The Gambia, the slender West African nation that unfurls gracefully along both banks of the winding Gambia River. Here, within the warm evening breeze, linger the timeless voices and lore of the Mandinka and Wolof ancestors. Rooted deep in this soil is an age-old lineage known as the tradition of the 'jali'—or 'griot'. A jali is far more than an ordinary singer or musician; they are the village historians, trusted counselors, genealogists, and keepers of collective memory.",
+        "At the sacred heart of the jali tradition lies the 'kora'. Picture a colossal dried gourd halved and stretched taut with cured cowhide, pierced by a long hardwood neck. Across it are strung twenty-one strings, traditionally made of twisted rawhide or fishing line. Though deceptively rustic in appearance, the sounds it yields are otherworldly—an exquisite, harp-like cascade of sublime notes.",
+        "Legend weaves a mystical aura around the origins of the kora. Lore keepers recount that centuries ago, the instrument did not belong to humankind at all, but to the ethereal spirits and woodland nymphs wandering deep in the enchanted forests. It is said that a master griot named Gansamba heard its haunting melody drifting near a sacred cave in Kansala. Enchanted, he won over the elusive forest spirits with his profound reverence for song, carrying the wondrous instrument back into the realm of mortals.",
+        "While folk legends speak of forest spirits, historians trace the kora's emergence to the Kaabu Empire during the 18th or 19th century. In that era, the lineage of kings, monumental battles, and ancestral treaties were never committed to parchment; they were inscribed solely in human memory. From tender childhood, jali families have handed down these songs, lineages, and intricate melodies across generations, with each family guarding its own unique repertoire and history.",
+        "In bygone days, whenever bitter conflict flared between rival chieftains or kings, it was the jali who stepped between drawn swords as emissaries of peace. By singing of the shared nobility of both lineages and recounting ancient pacts of brotherhood, a jali could avert bloodshed. Their voices carried such immense authority and spiritual weight that even proud monarchs laid down their arms. The kora and its players were not just artists; they were pillars of social diplomacy and peacekeeping.",
+        "Becoming a jali is no casual hobby or easy pursuit; it is a profound calling passed down through bloodlines from parent to child. From the earliest years of childhood, apprentices must memorize centuries of epic tales, kingly dynasties, and the intricate finger-work needed to master the kora. Only after years of relentless practice, strict discipline, and spiritual dedication is an artist recognized as a true jali.",
+        "Whenever a jali takes the stage at a communal gathering, their presence is resplendent. Draped in sweeping, colorful traditional robes known as 'boubous', they command effortless reverence as elders and wide-eyed children gather close to listen. Of the kora's twenty-one strings, eleven are plucked with the left hand and ten with the right—a musical embodiment of cosmic balance, bridging the past and the present.",
+        "As modernization swept across The Gambia, bringing contemporary sounds and media, oral traditions inevitably faced new pressures. Yet the jali tradition did not wither; it adapted with remarkable resilience. Today, the kora's celestial notes resonate far beyond Gambian villages, filling prestigious concert halls around the world. Master virtuosos such as Toumani Diabaté have elevated the kora to celebrated acclaim on the international world music stage.",
+        "Even today, when a child is born, a wedding is celebrated, or an important rite of passage takes place in The Gambia, the presence of a jali remains indispensable. No milestone feels complete without their blessings and songs. UNESCO has formally inscribed the West African griot tradition as an Intangible Cultural Heritage of Humanity, ensuring this timeless art flows ceaselessly, much like the Gambia River itself.",
+        "The story of The Gambia reminds us that history is not bound merely to the brittle pages of old books; it can live dynamically within the notes of a song. If you ever have the chance, pause and listen to the delicate strum of the kora—you will hear the gentle murmur of the Gambia River and the grand epics of ancient kingdoms whispering in the wind. For as long as those melodies endure, the memory of the ancestors will never fade."
+      ],
+      "why": "The kora and jali tradition is the beating heart of Gambian cultural identity, preserving centuries of unwritten history through musical storytelling. It represents a sublime harmony of art, ancestry, and social diplomacy that has garnered global admiration for West African culture.",
+      "where": "Today, musical schools and traditional jali workshops can be found in Gambian hubs like Banjul and Brikama, as well as at cultural festivals along the banks of the Gambia River and on world music concert stages across the globe.",
+      "truth": "The tale of the kora originating from woodland spirits or forest fairies is an enchanting folk myth. Authenticated history reveals that the instrument developed during the Kaabu Empire in the 18th to 19th centuries, safeguarded and passed down orally by dedicated lineages of jalis.",
+      "info": [
+        [
+          "Capital",
+          "Banjul"
+        ],
+        [
+          "Languages",
+          "English (official), Mandinka, Wolof"
+        ],
+        [
+          "Currency",
+          "Dalasi (GMD)"
+        ],
+        [
+          "Key Fact",
+          "The Gambia is the smallest country in mainland Africa, entirely bordering both banks of the Gambia River."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Kora (instrument)",
+        "url": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+        "publisher": "Wikipedia",
+        "note": "The kora (Manding languages: ߞߐߙߊ kɔra) is a stringed instrument used extensively in West Africa."
+      },
+      {
+        "title": "Mandinka people",
+        "url": "https://en.wikipedia.org/wiki/Mandinka_people",
+        "publisher": "Wikipedia",
+        "note": "The Mandinka or Malinke are a West African ethnic group indigenous to southern Mali, The Gambia, southern Senegal and eastern Guinea."
+      },
+      {
+        "title": "Kaabu",
+        "url": "https://en.wikipedia.org/wiki/Kaabu",
+        "publisher": "Wikipedia",
+        "note": "Kaabu (1537–1867), also written Gabu, Ngabou, and N'Gabu, was a federation of Mandinka kingdoms in the Senegambia region centered within modern northeastern Gui",
+        "hi_url": "https://hi.wikipedia.org/wiki/काबू"
       }
     ],
     "story_version": 2
