@@ -18065,7 +18065,15 @@
           "hi": "पाषाण काल का सिस्टीन चैपल",
           "en": "Sistine Chapel of Prehistory"
         },
-        "q": "Lascaux cave replica painting"
+        "q": "Lascaux cave replica painting",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Lascaux%2C_replica_03.JPG/960px-Lascaux%2C_replica_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG",
+          "en": "Lascaux, replica in the Brno museum Anthropos",
+          "hi": "🇫🇷 France: Lascaux, replica 03",
+          "credit": "HTO, Public domain",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18140,7 +18148,25 @@
         "hi_url": "https://hi.wikipedia.org/wiki/फ़्रान्स"
       }
     ],
-    "story_version": 2
+    "story_version": 2,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re%2C_septembre_2015.jpg/960px-Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re%2C_septembre_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re,_septembre_2015.jpg",
+        "en": "Tour métallique de Fourvière, Lyon.",
+        "hi": "🇫🇷 France: Lyon - Tour métallique de Fourvière, septembre 2015",
+        "credit": "Yann Caradec from Paris, France, CC BY-SA 2.0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Landmark_81_%281%29.jpg/960px-Landmark_81_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Landmark_81_(1).jpg",
+        "en": "Landmark 81, in Ho Chi Minh City, Vietnam",
+        "hi": "🇫🇷 France: Landmark 81 (1)",
+        "credit": "Gzzz, CC0",
+        "commons": true
+      }
+    ]
   },
   {
     "day": 62,
@@ -18269,7 +18295,15 @@
           "hi": "फ्रांसीसी वैज्ञानिकों की जांच",
           "en": "The Scientific Inquiry"
         },
-        "q": "mass spectrometer laboratory"
+        "q": "mass spectrometer laboratory",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_%28qTOF%29_in_CAFIA_laboratory%2C_Czech_Republic.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Liquid_chromatograph_with_a_mass_spectrometer_operating_on_the_principle_of_flight_time_in_combination_with_a_quadrupole_analyzer_(qTOF)_in_CAFIA_laboratory,_Czech_Republic.jpg",
+          "en": "Liquid chromatograph with a mass spectrometer operating on the principle of flight time in combination with a quadrupole analyzer (qTOF) in CAFIA laboratory, Czech Republic",
+          "hi": "🇬🇦 Gabon: Liquid chromatograph with a mass spectrometer operating on the principle of flight time in combination with a quadrupole analyzer (qTOF) in CAFIA laboratory, Czech Republic",
+          "credit": "Sarka Na kopci, CC BY-SA 4.0",
+          "commons": true
+        }
       },
       {
         "p": [
@@ -18698,5 +18732,322 @@
       }
     ],
     "story_version": 2
+  },
+  {
+    "day": 64,
+    "date": "2027-01-01",
+    "country": "Georgia",
+    "flag": "🇬🇪",
+    "kind": "myth",
+    "title": "गर्म चश्मे और बाज़ की उड़ान",
+    "teaser": "जंगल में खोए एक शिकारी बाज़ ने राजा को ऐसी जादुई ज़मीन दिखाई, जिसने एक नए शहर की नींव रख दी।",
+    "story": [
+      "हवा में काकेशस के पहाड़ों की तेज़ ठंडक घुली थी और नीचे म्त्क्वारी नदी की घाटी में घना, ख़ामोश जंगल पसरा था। दूर किसी परिंदे के फड़फड़ाने की हल्की आवाज़ आई और पांचवीं सदी के राजा वाख़्तांग गोर्गासाली ने अपने घोड़े की लगाम थाम ली। उस दोपहर राजा अपने पसंदीदा बाज़ के साथ शिकार की तलाश में निकले थे। राजा का भारी-भरकम डील-डौल और सिर पर बना भेड़िये जैसा दिखने वाला हेलमेट उनकी ख़ास पहचान था।",
+      "अचानक झाड़ियों से एक तीतर उड़कर आसमान की ओर भागा। राजा ने बिना पल गँवाए अपनी कलाई से सधे हुए बाज़ को हवा में छोड़ दिया। बाज़ बिजली की तेज़ी से शिकार के पीछे लपका और दोनों परिंदे पेड़ों की घनी डालियों के पार ओझल हो गए। कुछ देर तक सिर्फ़ हवा की सांय-सांय और पत्तों की खड़खड़ाहट ही सुनाई दी।",
+      "काफ़ी देर बीत जाने पर भी जब बाज़ लौटकर नहीं आया, तो राजा और उनके साथी चिंतित हो उठे। वह कोई मामूली बाज़ नहीं, बल्कि राजा का सबसे चहेता और वफ़ादार शिकारी था। राजा अपने घोड़े को झाड़ियों और पथरीली पगडंडियों से निकालते हुए जंगल के गहरे हिस्से की तरफ़ बढ़े। उनके पीछे अंगरक्षकों का छोटा सा दस्ता भी सावधानी से कदम बढ़ा रहा था।",
+      "जंगल के भीतर चलते-चलते अचानक हवा का मिज़ाज बदलने लगा। ठंडी बर्फीली हवा के बीच अचानक एक हल्की सी उमस और गंधक की जानी-पहचानी महक घुलने लगी। राजा ने गौर किया कि आगे पेड़ों के बीच से धुएँ जैसी हल्की-हल्की भाप उठ रही थी। पहले तो उन्हें लगा कि शायद किसी चरवाहे ने आग जलाई है, मगर वहाँ आग की कोई तपिश नहीं थी।",
+      "भाप का पीछा करते हुए जब वे एक खुली पथरीली ढलान पर पहुँचे, तो उनकी आँखें खुली की खुली रह गईं। ज़मीन के सीने को चीरकर खौलता हुआ पानी बाहर निकल रहा था और भाप के घने बादल बना रहा था। वहीं पास के एक गर्म जलकुंड में उनका शिकारी बाज़ और तीतर दोनों गिरे हुए थे। माना जाता है कि उस खौलते पानी की गर्मी ने उन दोनों की जान ले ली थी।",
+      "राजा वाख़्तांग घोड़े से नीचे उतरे और झुककर पानी की सतह को छुआ। पानी वाकई इतना गर्म था कि हड्डियों तक जमी ठंड पलक झपकते ही पिघल गई। वे उस जगह की बनावट को ध्यान से देखने लगे। चारों तरफ़ ऊँची पहाड़ियों का पहरा था और पास ही जीवन देने वाली नदी बह रही थी।",
+      "उस दौर में जॉर्जिया के इलाके को 'इबेरिया' कहा जाता था और उसकी पुरानी राजधानी 'म्त्स्खेता' थी। पर राजा वाख़्तांग लंबे समय से एक ऐसी जगह की तलाश में थे जो व्यापारिक रास्तों के केंद्र में हो और जहाँ रक्षा करना आसान हो। इस गर्म पानी के चश्मे और चारों ओर फैली वादियों ने राजा के दिल में एक बड़ा ख़्याल पैदा कर दिया।",
+      "कहा जाता है कि राजा ने वहीं खड़े होकर अपने सैनिकों से कहा कि यह कोई मामूली जंगल नहीं, बल्कि कुदरत का नायाब तोहफ़ा है। यहाँ कड़ाके की सर्दियों में भी ज़मीन अपने भीतर जीवन की गरमाहट संजोए रखती है। राजा ने फ़ैसला किया कि इस घने जंगल को साफ़ किया जाएगा और यहाँ एक नया, आलीशान शहर बसाया जाएगा।",
+      "प्राचीन जॉर्जियाई भाषा में 'त्बिली' का अर्थ होता है गर्म। इसी शब्द से इस नई जगह का नाम पड़ा 'त्बिलिसी', यानी गर्म चश्मों की नगरी। राजा वाख़्तांग ने शहर की दीवारें बनवाने की योजना बनाई और इस सपने की शुरुआत कर दी। हालाँकि शहर को पूरी तरह राजधानी का रूप उनके बेटे दाची के समय में मिला।",
+      "सदियाँ बीत गईं, अरब, फ़ारसी, मंगोल और रूसी साम्राज्यों के अनगिनत हमले हुए, पर त्बिलिसी वहीं डटा रहा। वे सल्फर के गर्म चश्मे आज भी उसी जगह बहते हैं, जहाँ राजा का बाज़ गिरा था। उन चश्मों के ऊपर बने पुराने ईंटों के गुंबददार हम्माम आज भी दुनिया भर के मुसाफ़िरों को वही प्राचीन भाप और सुकून देते हैं।",
+      "कभी-कभी इतिहास किसी बड़ी जंग से नहीं, बल्कि एक छोटे से संयोग से अपनी दिशा बदल लेता है। एक शिकारी परिंदे की आख़िरी उड़ान ने काकेशस के दिल में एक ऐसा शहर रोप दिया, जो आज भी अपने गर्म पानी और खुले दिल की मेहमाननवाज़ी के लिए जाना जाता है। त्बिलिसी की शामों में आज भी जब भाप उठती है, तो लगता है कि राजा वाख़्तांग का क़िस्सा कल ही की बात हो।"
+    ],
+    "why": "यह लोककथा जॉर्जिया की राजधानी त्बिलिसी के जन्म की सबसे लोकप्रिय दास्तान है। यह बताती है कि कैसे कुदरती गर्म सल्फर के चश्मों ने एक ऐतिहासिक शहर की नींव रखी। आज भी जॉर्जियाई संस्कृति में राजा वाख़्तांग और उनके बाज़ की यह कहानी गर्व से सुनाई जाती है।",
+    "where": "यह कहानी त्बिलिसी के पुराने हिस्से 'अबानोतुबानी' (सल्फर बाथ ज़िला) में जीवंत है। म्त्क्वारी नदी के किनारे मेटेखी चट्टान पर राजा वाख़्तांग गोर्गासाली की भव्य घुड़सवार प्रतिमा स्थापित है, जहाँ से वे पूरे पुराने शहर को निहारते हैं।",
+    "truth": "राजा वाख़्तांग प्रथम (गोर्गासाली) पांचवीं सदी के एक ऐतिहासिक शासक थे और उन्होंने त्बिलिसी के विकास में अहम भूमिका निभाई थी। बाज़ और तीतर के गर्म कुंड में गिरने वाली कहानी एक बेहद प्रसिद्ध लोककथा है, जिसे त्बिलिसी के नाम ('त्बिली' यानी गर्म) और सल्फर चश्मों के महत्व को समझाने के लिए पीढ़ियों से जोड़ा जाता रहा है।",
+    "info": [
+      [
+        "राजधानी",
+        "त्बिलिसी"
+      ],
+      [
+        "भाषा",
+        "जॉर्जियाई"
+      ],
+      [
+        "मुद्रा",
+        "जॉर्जियाई लारी (GEL)"
+      ],
+      [
+        "खास बात",
+        "जॉर्जिया को दुनिया में शराब (वाइन) बनाने के सबसे प्राचीन ज्ञात पालनों में गिना जाता है, जहाँ मिट्टी के मटकों (क़्वेवरी) में वाइन बनाने की 8,000 साल पुरानी परंपरा है।"
+      ]
+    ],
+    "image_queries": [
+      "Vakhtang Gorgasali monument Tbilisi Metekhi",
+      "Abanotubani sulfur baths Tbilisi dome"
+    ],
+    "source_queries": [
+      "Tbilisi founding legend Vakhtang I of Iberia",
+      "Vakhtang I of Iberia",
+      "Abanotubani"
+    ],
+    "tiles": [
+      {
+        "p": [
+          0,
+          0
+        ],
+        "h": {
+          "hi": "म्त्क्वारी घाटी में शिकार",
+          "en": "Hunting in Mtkvari Valley"
+        },
+        "q": "Vakhtang Gorgasali monument Tbilisi",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vakhtang_Gorgasali_monument_-_panoramio.jpg/960px-Vakhtang_Gorgasali_monument_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Vakhtang_Gorgasali_monument_-_panoramio.jpg",
+          "en": "Vakhtang Gorgasali monument",
+          "hi": "🇬🇪 Georgia: Vakhtang Gorgasali monument - panoramio",
+          "credit": "Ivan Z, CC BY-SA 3.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          1,
+          1
+        ],
+        "h": {
+          "hi": "बाज़ की उड़ान",
+          "en": "Flight of the Falcon"
+        },
+        "q": "falcon hunting pheasant",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FALCON_%283467783224%29.jpg/960px-FALCON_%283467783224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:FALCON_(3467783224).jpg",
+          "en": "FALCON (3467783224)",
+          "hi": "🇬🇪 Georgia: FALCON (3467783224)",
+          "credit": "KNOW MALTA by Peter Grima, CC BY-SA 2.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          2,
+          2
+        ],
+        "h": {
+          "hi": "जंगल में खोज",
+          "en": "Search in the Wilds"
+        },
+        "q": "Georgia Caucasus forest landscape",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Valley_landscape_from_the_Zugdidi_%E2%80%93_Mestia_road_near_Ghvebaldi.jpg/960px-Valley_landscape_from_the_Zugdidi_%E2%80%93_Mestia_road_near_Ghvebaldi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Valley_landscape_from_the_Zugdidi_%E2%80%93_Mestia_road_near_Ghvebaldi.jpg",
+          "en": "Valley landscape from the Zugdidi – Mestia road near Ghvebaldi",
+          "hi": "🇬🇪 Georgia: Valley landscape from the Zugdidi – Mestia road near Ghvebaldi",
+          "credit": "FingerWiki, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          3,
+          3
+        ],
+        "h": {
+          "hi": "सल्फर और भाप की गंध",
+          "en": "Scent of Sulfur and Steam"
+        },
+        "q": "natural hot spring steam",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Georgia%2C_Abkhasia%2C_Gulripshi_-_Kyndygsky_hot_spring_WMID2229298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Gulripshi_-_Kyndygsky_hot_spring_WMID2229298.jpg",
+          "en": "Georgia, Abkhasia, Gulripshi - Kyndygsky hot spring WMID2229298",
+          "hi": "🇬🇪 Georgia: Georgia, Abkhasia, Gulripshi - Kyndygsky hot spring WMID2229298",
+          "credit": "Guest, CC BY-SA 3.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          4,
+          4
+        ],
+        "h": {
+          "hi": "खौलता हुआ जलकुंड",
+          "en": "The Scalding Spring"
+        },
+        "q": "thermal sulfur spring Tbilisi"
+      },
+      {
+        "p": [
+          5,
+          5
+        ],
+        "h": {
+          "hi": "कुदरत का करिश्मा",
+          "en": "A Natural Wonder"
+        },
+        "q": "Mtkvari River Tbilisi gorge"
+      },
+      {
+        "p": [
+          6,
+          6
+        ],
+        "h": {
+          "hi": "एक नए शहर का ख़्याल",
+          "en": "Vision for a Capital"
+        },
+        "q": "Mtskheta Georgia historical",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mtskheta%2C_former_capital_of_Georgia_%28A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "https://commons.wikimedia.org/wiki/File:Mtskheta,_former_capital_of_Georgia_(A).jpg",
+          "en": "Mtskheta, former capital of Georgia (A)",
+          "hi": "🇬🇪 Georgia: Mtskheta, former capital of Georgia (A)",
+          "credit": "Kennan, George, 1845-1924 -- CompilerFot. I.Abuladze., Public domain",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          7,
+          7
+        ],
+        "h": {
+          "hi": "ज़मीन की गरमाहट",
+          "en": "Warmth of the Earth"
+        },
+        "q": "Old Tbilisi landscape panoramic"
+      },
+      {
+        "p": [
+          8,
+          8
+        ],
+        "h": {
+          "hi": "त्बिलिसी की बुनियाद",
+          "en": "Foundation of Tbilisi"
+        },
+        "q": "Narikala fortress Tbilisi Georgia",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg/960px-Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Narikala_fortress,_Tbilisi,_Georgia.jpg",
+          "en": "The fortress of Narikala ნარიყალა and church of st. Nicolas.",
+          "hi": "🇬🇪 Georgia: Narikala fortress, Tbilisi, Georgia",
+          "credit": "This work is created by George Melashvili. You can redistribute it or modify it , CC BY-SA 3.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          9,
+          9
+        ],
+        "h": {
+          "hi": "अबानोतुबानी के हम्माम",
+          "en": "Bathhouses of Abanotubani"
+        },
+        "q": "Abanotubani sulfur baths Tbilisi",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2014_Tbilisi%2C_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_%2801%29.jpg/960px-2014_Tbilisi%2C_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:2014_Tbilisi,_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_(01).jpg",
+          "en": "Sulfur baths in Abanotubani. Bath № 5. Tbilisi, Georgia.",
+          "hi": "🇬🇪 Georgia: 2014 Tbilisi, Łaźnie siarkowe w Abanotubani (01)",
+          "credit": "Marcin Konsek, CC BY-SA 4.0",
+          "commons": true
+        }
+      },
+      {
+        "p": [
+          10,
+          10
+        ],
+        "h": {
+          "hi": "क़िस्सा और हक़ीक़त",
+          "en": "Legend and Legacy"
+        },
+        "q": "Metekhi church and statue Tbilisi",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tbilisi_The_Metekhi_Church_of_Assumption_IMG_8876_1920.jpg/960px-Tbilisi_The_Metekhi_Church_of_Assumption_IMG_8876_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "https://commons.wikimedia.org/wiki/File:Tbilisi_The_Metekhi_Church_of_Assumption_IMG_8876_1920.jpg",
+          "en": "Tbilisi. The Metekhi Church of Assumption",
+          "hi": "🇬🇪 Georgia: Tbilisi The Metekhi Church of Assumption IMG 8876 1920",
+          "credit": "Alexxx1979, CC BY-SA 4.0",
+          "commons": true
+        }
+      }
+    ],
+    "tiles_n": 11,
+    "en": {
+      "title": "Warm Springs and the Falcon's Flight",
+      "teaser": "A hunting falcon lost in the wilderness led a fifth-century king to an enchanted spring, laying the foundation of a legendary capital city.",
+      "story": [
+        "The biting chill of the Caucasus mountains hung in the air, drifting down over the silent, impenetrable forest of the Mtkvari River valley. Somewhere in the distance, wings fluttered faintly against the breeze, prompting King Vakhtang Gorgasali of the fifth century to rein in his steed. That afternoon, the monarch had ridden out to hunt, his prized falcon perched upon his wrist. Towering and broad-shouldered, the king was instantly recognizable by his legendary helmet adorned with the likeness of a wolf.",
+        "Suddenly, a pheasant burst from the dense underbrush, rocketing skyward. Without wasting a breath, the king loosed the trained falcon into the crisp air. Striking like a bolt of lightning, the raptor streaked after its quarry, and within seconds both birds vanished beyond the tangled canopy of trees. For a long while, only the whistling wind and the rustle of dry leaves broke the stillness.",
+        "When time stretched on and the falcon failed to return, a shadow of worry fell over the king and his retinue. This was no ordinary raptor, but the monarch's favorite and most trusted companion. Guiding his mount through thorn thickets and rocky scree, the king pushed deeper into the untamed woods, his small escort of royal guards following watchfully in his wake.",
+        "As they penetrated the deep heart of the forest, the atmosphere began to shift oddly. Amidst the alpine frost, the air turned humid and heavy, tinged with the unmistakable mineral tang of sulfur. Through the thick trunks ahead, King Vakhtang spotted wisps of pale steam curling toward the sky. At first, he suspected a stray shepherd’s campfire, yet there was neither the crackle of burning timber nor the dry heat of an open flame.",
+        "Tracking the rising vapor to an open rocky slope, the hunting party stopped in absolute wonder. Scalding water was bursting straight from the earth's belly, churning into thick, billowy clouds of steam. There, submerged in a boiling natural pool, lay both the hunting falcon and its prey. The searing heat of the geothermal waters had claimed both lives in an instant.",
+        "King Vakhtang dismounted and knelt at the water's edge, tentatively touching the steaming pool. It was astonishingly hot, carrying a radiant warmth that melted the bone-deep mountain chill in mere moments. Standing tall, he studied the rugged topography around him: fortified naturally by steep protective ridges on every side, with the life-giving river coursing gracefully nearby.",
+        "In those days, the realm of Georgia was known as Iberia, ruled from its ancient capital of Mtskheta. Yet for years, King Vakhtang had yearned for a site situated firmly at the crossroads of vital trade routes, one far easier to fortify and defend. Gazing upon the steam rising over the pristine valley, an audacious vision took root in the king's heart.",
+        "Tradition tells that the king turned to his men then and there, declaring that this was no ordinary wilderness, but an extraordinary gift of nature. Even in the depths of winter, this fertile earth cradled life-giving warmth within its breast. The king resolved that the dense forest would be cleared, and upon this steaming earth, a grand and magnificent new city would rise.",
+        "In ancient Georgian, the word *tbili* means \"warm.\" From this root arose the name of the new settlement: Tbilisi, the city of warm springs. King Vakhtang drew up plans to raise stout defensive walls, setting the epic transformation in motion—though it fell to his son and successor, Dachi, to complete the transfer of the royal capital.",
+        "Centuries rolled by, weathering tempestuous waves of Arab, Persian, Mongol, and Russian invasions, yet Tbilisi endured unconquered in spirit. The very sulfur springs where the falcon met its fate still bubble to the surface today. Above them stand the iconic brick-domed bathhouses of Abanotubani, offering weary wanderers from around the globe the same timeless steam and soothing embrace that astonished an ancient king.",
+        "History, at times, is shaped not by thunderous battles, but by a sudden, fateful accident. The final swoop of a hunting falcon sowed the seed for a storied metropolis in the heart of the Caucasus—a city celebrated to this day for its warm waters and even warmer hospitality. Whenever steam curls into the evening air of Tbilisi, it feels as though King Vakhtang’s legendary hunt took place only yesterday."
+      ],
+      "why": "This legend tells the foundational origin story of Tbilisi, the capital of Georgia. It illustrates how natural thermal sulfur springs gave rise to an ancient capital. To this day, Georgians recount the tale of King Vakhtang and his falcon with deep cultural pride.",
+      "where": "The legend lives on in Abanotubani, the historic sulfur bath district of Old Tbilisi. High on the Metekhi cliff overlooking the Mtkvari River, an imposing equestrian statue of King Vakhtang Gorgasali watches over the historic quarter.",
+      "truth": "King Vakhtang I (Gorgasali) was a genuine fifth-century monarch of Iberia who was instrumental in moving the Georgian capital to Tbilisi. The tale of the falcon and the pheasant falling into the boiling spring is a beloved founding myth, long told to explain the city's name (from \"tbili\", meaning warm) and its famous geothermal waters.",
+      "info": [
+        [
+          "Capital",
+          "Tbilisi"
+        ],
+        [
+          "Language",
+          "Georgian"
+        ],
+        [
+          "Currency",
+          "Georgian Lari (GEL)"
+        ],
+        [
+          "Did You Know?",
+          "Georgia is widely considered the cradle of wine, boasting an unbroken 8,000-year-old tradition of fermenting wine in subterranean clay vessels known as kvevri."
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "title": "Vakhtang I",
+        "url": "https://en.wikipedia.org/wiki/Vakhtang_I",
+        "publisher": "Wikipedia",
+        "note": "Vakhtang I Gorgasali (Georgian: ვახტანგ I გორგასალი, romanized: vakht'ang I gorgasali; c. 439 or 443 – 502 or 522), of the Chosroid dynasty, was a king (mepe) o"
+      },
+      {
+        "title": "Abanotubani",
+        "url": "https://en.wikipedia.org/wiki/Abanotubani",
+        "publisher": "Wikipedia",
+        "note": "Abanotubani (Georgian: აბანოთუბანი, literally \"bath district\") is the ancient district of Tbilisi, Georgia, known for its sulphuric baths."
+      },
+      {
+        "title": "The Peanut Butter Falcon",
+        "url": "https://en.wikipedia.org/wiki/The_Peanut_Butter_Falcon",
+        "publisher": "Wikipedia",
+        "note": "The Peanut Butter Falcon is a 2019 American independent Southern Gothic buddy comedy drama film written and directed by Tyler Nilson and Michael Schwartz, in th"
+      }
+    ],
+    "story_version": 2,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi%2C_Georgia.jpg/960px-Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Metekhi_Church_and_King_Vakhtang_Gorgasali_equestrian_monument_in_Tbilisi,_Georgia.jpg",
+        "en": "Metekhi Church and King Vakhtang Gorgasali equestrian monument in Tbilisi, Georgia",
+        "hi": "🇬🇪 Georgia: Metekhi Church and King Vakhtang Gorgasali equestrian monument in Tbilisi, Georgia",
+        "credit": "Rikitza, CC BY-SA 3.0",
+        "commons": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vakhtang_Gorgasali_monument_-_panoramio.jpg/960px-Vakhtang_Gorgasali_monument_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Vakhtang_Gorgasali_monument_-_panoramio.jpg",
+        "en": "Vakhtang Gorgasali monument",
+        "hi": "🇬🇪 Georgia: Vakhtang Gorgasali monument - panoramio",
+        "credit": "Ivan Z, CC BY-SA 3.0",
+        "commons": true
+      }
+    ]
   }
 ]
